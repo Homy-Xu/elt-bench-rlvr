@@ -1,0 +1,518 @@
+[
+  {
+    "case": 2,
+    "repeat": 2,
+    "hint": true,
+    "seed": 61202,
+    "action": {
+      "tool": "build",
+      "sql": "WITH car_stats AS (SELECT train_id, SUM(CASE WHEN sides='double' AND position=3 THEN 1 ELSE 0 END) as double_at_3, SUM(CASE WHEN roof='arc' OR roof='flat' OR roof='jagged' THEN 1 ELSE 0 END) as open_roof_count, COUNT(*) as total_cars, MAX(CASE WHEN position=1 THEN shape END) as head_shape FROM cars GROUP BY train_id) SELECT train.id AS train_id, train.direction, CASE WHEN train.direction='east' AND (SELECT total_cars FROM car_stats WHERE train_id=train.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN (SELECT SUM(CASE WHEN len='long' THEN 1 ELSE 0 END) FROM cars WHERE train_id=train.id) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN (SELECT double_at_3 FROM car_stats WHERE train_id=train.id) > 0 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN (SELECT head_shape FROM car_stats WHERE train_id=train.id) IN ('rectangle', 'u_shaped', 'ellipse') THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, (SELECT open_roof_count FROM car_stats WHERE train_id=train.id) AS number_of_open_roof_car FROM train ORDER BY train.id"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.48,
+    "usage": {
+      "input": 1473,
+      "generated": 323
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 2,
+    "hint": true,
+    "seed": 61102,
+    "action": {
+      "tool": "build",
+      "sql": "SELECT t.id AS train_id, t.direction, CASE WHEN t.direction = 'east' AND (SELECT COUNT(*) FROM cars WHERE cars.train_id = t.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN (SELECT SUM(CASE WHEN cars.len = 'long' THEN 1 ELSE 0 END) FROM cars WHERE cars.train_id = t.id) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN (SELECT MAX(CASE WHEN cars.sides = 'double' AND cars.position = 3 THEN 1 ELSE 0 END) FROM cars WHERE cars.train_id = t.id) = 1 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN (SELECT MAX(CASE WHEN cars.shape = 'rectangle' THEN 1 ELSE 0 END) FROM cars WHERE cars.train_id = t.id) = 1 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE((SELECT SUM(CASE WHEN cars.roof IN ('arc', 'flat', 'jagged', 'none', 'peaked') THEN 1 ELSE 0 END) FROM cars WHERE cars.train_id = t.id), 0) AS number_of_open_roof_car FROM train t ORDER BY t.id"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.48,
+    "usage": {
+      "input": 1723,
+      "generated": 299
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 1,
+    "hint": false,
+    "seed": 61101,
+    "action": {
+      "tool": "inspect"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1669,
+      "generated": 7
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 0,
+    "hint": true,
+    "seed": 61000,
+    "action": {
+      "tool": "build",
+      "sql": "SELECT t.id AS train_id, t.direction, CASE WHEN t.direction = 'east' AND (SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN (SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id AND c.len = 'long') > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN EXISTS (SELECT 1 FROM cars c WHERE c.train_id = t.id AND c.position = 3 AND c.sides = 'double') THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN EXISTS (SELECT 1 FROM cars c WHERE c.train_id = t.id AND c.position = 1 AND c.shape = 'rectangle') THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE((SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id AND c.roof = 'none'), 0) AS number_of_open_roof_car FROM train t"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 1.0,
+    "usage": {
+      "input": 1202,
+      "generated": 248
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 0,
+    "hint": false,
+    "seed": 61100,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1669,
+      "generated": 7
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 2,
+    "hint": true,
+    "seed": 61302,
+    "action": {},
+    "error": "unrecognized_action",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1224,
+      "generated": 583
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 0,
+    "hint": false,
+    "seed": 61000,
+    "action": {},
+    "error": "unrecognized_action",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1152,
+      "generated": 449
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 0,
+    "hint": false,
+    "seed": 61300,
+    "action": {},
+    "error": "unrecognized_action",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1170,
+      "generated": 713
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 2,
+    "hint": false,
+    "seed": 61302,
+    "action": {},
+    "error": "unrecognized_action",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1170,
+      "generated": 420
+    }
+  },
+  {
+    "case": 2,
+    "repeat": 0,
+    "hint": true,
+    "seed": 61200,
+    "action": {
+      "tool": "build",
+      "sql": "WITH car_stats AS (SELECT train_id, SUM(CASE WHEN sides='double' AND position=3 THEN 1 ELSE 0 END) as double_at_3, SUM(CASE WHEN roof='arc' OR roof='flat' OR roof='jagged' THEN 1 ELSE 0 END) as open_roof_count, COUNT(*) as total_cars, MAX(CASE WHEN position=1 THEN shape END) as head_shape FROM cars GROUP BY train_id) SELECT train.id AS train_id, train.direction, CASE WHEN train.direction='east' AND (SELECT total_cars FROM car_stats WHERE train_id=train.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN (SELECT SUM(CASE WHEN shape='rectangle' OR shape='u_shaped' THEN 1 ELSE 0 END) FROM cars WHERE train_id=train.id) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN (SELECT double_at_3 FROM car_stats WHERE train_id=train.id) > 0 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN (SELECT head_shape FROM car_stats WHERE train_id=train.id) IN ('rectangle', 'u_shaped', 'ellipse') THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE((SELECT open_roof_count FROM car_stats WHERE train_id=train.id), 0) AS number_of_open_roof_car FROM train ORDER BY train.id"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.37,
+    "usage": {
+      "input": 1473,
+      "generated": 336
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 0,
+    "hint": true,
+    "seed": 61300,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_stats AS (\n  SELECT \n    t.id AS train_id,\n    t.direction,\n    COUNT(c.id) AS total_cars,\n    SUM(CASE WHEN c.len = 'long' THEN 1 ELSE 0 END) AS long_car_count,\n    MAX(CASE WHEN c.position = 3 AND c.sides = 'double' THEN 1 ELSE 0 END) AS has_double_3rd,\n    MAX(CASE WHEN c.shape = 'rectangle' AND c.position IN (1, 2) THEN 1 ELSE 0 END) AS has_rect_head,\n    SUM(CASE WHEN c.roof = 'none' THEN 1 ELSE 0 END) AS open_roof_count,\n    SUM(CASE WHEN t.direction = 'east' AND COUNT(c.id) < 4 THEN 1 ELSE 0 END) AS run_east_less_than_4\n  FROM train t\n  LEFT JOIN cars c ON t.id = c.train_id\n  GROUP BY t.id, t.direction\n)\nSELECT \n  train_id,\n  direction,\n  CASE WHEN run_east_less_than_4 = 1 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n  CASE WHEN long_car_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n  CASE WHEN has_double_3rd = 1 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n  CASE WHEN has_rect_head = 1 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n  COALESCE(open_roof_count, 0) AS number_of_open_roof_car\nFROM train_stats\nORDER BY train_id",
+      "turns_left": 7
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1224,
+      "generated": 400
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 1,
+    "hint": true,
+    "seed": 61101,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_info AS (SELECT t.id, t.direction FROM train t), east_count AS (SELECT train_id, COUNT(*) as cnt FROM cars WHERE direction = 'east' GROUP BY train_id), long_count AS (SELECT train_id, SUM(CASE WHEN len = 'long' THEN 1 ELSE 0 END) as l_cnt FROM cars GROUP BY train_id), double_3rd AS (SELECT train_id, MAX(CASE WHEN sides = 'double' AND position = 3 THEN 1 ELSE 0 END) as d3 FROM cars GROUP BY train_id), truck_head AS (SELECT train_id, MAX(CASE WHEN shape = 'rectangle' AND wheels = 2 THEN 1 ELSE 0 END) as rh FROM cars GROUP BY train_id), roof_count AS (SELECT train_id, SUM(CASE WHEN roof IN ('arc', 'flat', 'jagged', 'none', 'peaked') THEN 1 ELSE 0 END) as rc FROM cars GROUP BY train_id) SELECT i.id AS train_id, i.direction, CASE WHEN i.direction = 'east' AND (SELECT cnt FROM east_count WHERE train_id = i.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN (SELECT l_cnt FROM long_count WHERE train_id = i.id) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN (SELECT d3 FROM double_3rd WHERE train_id = i.id) = 1 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN (SELECT rh FROM truck_head WHERE train_id = i.id) = 1 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE((SELECT rc FROM roof_count WHERE train_id = i.id), 0) AS number_of_open_roof_car FROM train_info i ORDER BY i.id"
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1723,
+      "generated": 417
+    }
+  },
+  {
+    "case": 2,
+    "repeat": 1,
+    "hint": false,
+    "seed": 61201,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1473,
+      "generated": 7
+    }
+  },
+  {
+    "case": 2,
+    "repeat": 1,
+    "hint": true,
+    "seed": 61201,
+    "action": {
+      "tool": "build",
+      "sql": "WITH car_stats AS (SELECT train_id, SUM(CASE WHEN sides='double' AND position=3 THEN 1 ELSE 0 END) as double_at_3, SUM(CASE WHEN roof='arc' OR roof='flat' OR roof='jagged' THEN 1 ELSE 0 END) as open_roof_count, COUNT(*) as total_cars, MAX(CASE WHEN position=1 THEN shape END) as head_shape FROM cars GROUP BY train_id) SELECT train.id as train_id, train.direction, CASE WHEN train.direction='east' AND (SELECT total_cars FROM car_stats WHERE train_id=train.id) < 4 THEN 1 ELSE 0 END as run_east_and_has_less_than_4_cars, CASE WHEN (SELECT SUM(CASE WHEN shape='rectangle' OR shape='u_shaped' THEN 1 ELSE 0 END) FROM cars WHERE train_id=train.id) > 2 THEN 1 ELSE 0 END as has_more_than_2_long_cars, CASE WHEN (SELECT double_at_3 FROM car_stats WHERE train_id=train.id) > 0 THEN 1 ELSE 0 END as has_double_sided_cars_in_3rd_position, CASE WHEN (SELECT head_shape FROM car_stats WHERE train_id=train.id) IN ('rectangle', 'u_shaped', 'ellipse') THEN 1 ELSE 0 END as has_rectangular_shaped_head_cars, (SELECT open_roof_count FROM car_stats WHERE train_id=train.id) as number_of_open_roof_car FROM train ORDER BY train.id"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.37,
+    "usage": {
+      "input": 1473,
+      "generated": 330
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 2,
+    "hint": false,
+    "seed": 61102,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1669,
+      "generated": 7
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 2,
+    "hint": true,
+    "seed": 61002,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_base AS (SELECT id AS train_id, direction FROM train), cars_counted AS (SELECT train_id, COUNT(*) AS total_cars FROM cars GROUP BY train_id), cars_has_least_4 AS (SELECT train_id FROM cars_counted WHERE total_cars < 4), has_long_cars AS (SELECT train_id, COUNT(*) AS long_car_count FROM cars WHERE len = 'long' GROUP BY train_id), has_double_sided_3rd AS (SELECT train_id FROM cars WHERE position = 3 AND sides = 'double' GROUP BY train_id), has_rectangular_head AS (SELECT train_id FROM cars WHERE shape = 'rectangle' AND position = 1), open_roof_count AS (SELECT train_id, COUNT(*) AS open_roof_count FROM cars WHERE roof IN ('arc', 'flat', 'jagged') GROUP BY train_id)\nSELECT \n  tb.train_id,\n  tb.direction,\n  CASE WHEN c.has_least_4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n  CASE WHEN c.long_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n  CASE WHEN c.has_double_sided_3rd THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n  CASE WHEN c.has_rectangular_head THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n  COALESCE(c.open_roof_count, 0) AS number_of_open_roof_car\nFROM train_base tb\nJOIN cars_counted c ON tb.train_id = c.train_id\nJOIN cars_has_least_4 c0 ON tb.train_id = c0.train_id\nLEFT JOIN has_long_cars c1 ON tb.train_id = c1.train_id\nLEFT JOIN has_double_sided_3rd c2 ON tb.train_id = c2.train_id\nLEFT JOIN has_rectangular_head c3 ON tb.train_id = c3.train_id\nLEFT JOIN open_roof_count c4 ON tb.train_id = c4.train_id\nORDER BY tb.train_id"
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1202,
+      "generated": 460
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 2,
+    "hint": true,
+    "seed": 61402,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_info AS (SELECT id, direction, (SELECT COUNT(*) FROM cars WHERE cars.train_id=train.id AND cars.position <= 4) AS car_count FROM train), car_stats AS (SELECT train_id, (SELECT COUNT(*) FROM cars WHERE cars.train_id=train.id AND cars.len='long') AS long_car_count FROM train_info, cars GROUP BY train_id), third_pos_check AS (SELECT train_id, CASE WHEN EXISTS (SELECT 1 FROM cars WHERE cars.train_id=train_id AND cars.position=3 AND cars.sides='double') THEN 1 ELSE 0 END AS double_sided_check FROM train_info, cars GROUP BY train_id), head_check AS (SELECT train_id, CASE WHEN EXISTS (SELECT 1 FROM cars WHERE cars.train_id=train_id AND cars.position=1 AND cars.shape='rectangle') THEN 1 ELSE 0 END AS rectangular_check FROM train_info, cars GROUP BY train_id), open_roof AS (SELECT train_id, COALESCE(SUM(CASE WHEN cars.roof='none' THEN 1 ELSE 0 END), 0) AS open_roof_count FROM train_info, cars GROUP BY train_id) SELECT train_info.id AS train_id, train_info.direction, CASE WHEN train_info.direction='east' AND train_info.car_count < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN car_stats.long_car_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, third_pos_check.double_sided_check AS has_double_sided_cars_in_3rd_position, head_check.rectangular_check AS has_rectangular_shaped_head_cars, open_roof.open_roof_count AS number_of_open_roof_car FROM train_info LEFT JOIN car_stats ON train_info.id = car_stats.train_id LEFT JOIN third_pos_check ON train_info.id = third_pos_check.train_id LEFT JOIN head_check ON train_info.id = head_check.train_id LEFT JOIN open_roof ON train_info.id = open_roof.train_id"
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1398,
+      "generated": 431
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 2,
+    "hint": false,
+    "seed": 61002,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_car AS (\n  SELECT \n    t.id AS train_id,\n    t.direction,\n    c.position,\n    c.shape,\n    c.len,\n    c.sides,\n    c.roof,\n    c.load_num\n  FROM train t\n  LEFT JOIN cars c ON t.id = c.train_id\n)\nSELECT \n  train_id,\n  direction,\n  CASE WHEN direction = 'east' AND position_count < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n  CASE WHEN long_car_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n  CASE WHEN position = 3 AND sides = 'double' THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n  CASE WHEN shape = 'rectangle' THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n  COALESCE(open_roof_count, 0) AS number_of_open_roof_car\nFROM (\n  SELECT \n    train_id,\n    direction,\n    COUNT(DISTINCT CASE WHEN direction = 'east' THEN position END) AS position_count,\n    COUNT(DISTINCT CASE WHEN len = 'long' THEN position END) AS long_car_count,\n    MAX(CASE WHEN position = 3 AND sides = 'double' THEN 1 ELSE 0 END) AS has_double_sided_cars_in_3rd_position,\n    MAX(CASE WHEN shape = 'rectangle' THEN 1 ELSE 0 END) AS has_rectangular_shaped_head_cars,\n    MAX(CASE WHEN roof = 'none' OR roof = 'arc' OR roof = 'jagged' OR roof = 'peaked' THEN 1 END) AS has_open_roof,\n    COUNT(DISTINCT CASE WHEN roof = 'none' OR roof = 'arc' OR roof = 'jagged' OR roof = 'peaked' THEN position END) AS open_roof_count\n  FROM (\n    SELECT \n      tc.train_id,\n      tc.direction,\n      tc.position,\n      tc.shape,\n      tc.len,\n      tc.sides,\n      tc.roof,\n      tc.load_num\n    FROM train tc\n    FULL OUTER JOIN train_car tc2 ON tc.id = tc2.train_id\n  ) tc\n  GROUP BY train_id, direction\n)\nGROUP BY train_id, direction, run_east_and_has_less_than_4_cars, has_more_than_2_long_cars, has_double_sided_cars_in_3rd_position, has_rectangular_shaped_head_cars, number_of_open_roof_car\nORDER BY train_id"
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1152,
+      "generated": 599
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 1,
+    "hint": false,
+    "seed": 61401,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1398,
+      "generated": 7
+    }
+  },
+  {
+    "case": 2,
+    "repeat": 2,
+    "hint": false,
+    "seed": 61202,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1473,
+      "generated": 7
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 2,
+    "hint": false,
+    "seed": 61402,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1398,
+      "generated": 7
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 1,
+    "hint": false,
+    "seed": 61001,
+    "action": {},
+    "error": "unrecognized_action",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1152,
+      "generated": 457
+    }
+  },
+  {
+    "case": 1,
+    "repeat": 0,
+    "hint": true,
+    "seed": 61100,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_correlated AS (SELECT t.id AS train_id, t.direction, (SELECT COUNT(*) FROM cars c2 WHERE c2.train_id = t.id) AS car_count, (SELECT SUM(CASE WHEN c2.len = 'long' THEN 1 ELSE 0 END) FROM cars c2 WHERE c2.train_id = t.id) AS long_count, (SELECT MAX(CASE WHEN c2.sides = 'double' AND c2.position = 3 THEN 1 ELSE 0 END) FROM cars c2 WHERE c2.train_id = t.id) AS double_3rd, (SELECT MAX(CASE WHEN c2.shape = 'rectangle' AND c2.wheels = 2 THEN 1 ELSE 0 END) FROM cars c2 WHERE c2.train_id = t.id) AS truck_head, (SELECT SUM(CASE WHEN c2.roof IN ('arc', 'flat', 'jagged', 'none', 'peaked') THEN 1 ELSE 0 END) FROM cars c2 WHERE c2.train_id = t.id) AS open_roof_cars FROM train t GROUP BY t.id, t.direction) SELECT train_id, direction, CASE WHEN direction = 'east' AND car_count < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN long_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN double_3rd = 1 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN truck_head = 1 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE(open_roof_cars, 0) AS number_of_open_roof_car FROM train_correlated ORDER BY train_id"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.48,
+    "usage": {
+      "input": 1723,
+      "generated": 390
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 0,
+    "hint": false,
+    "seed": 61400,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1398,
+      "generated": 7
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 0,
+    "hint": true,
+    "seed": 61400,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_counts AS (SELECT train_id, COUNT(*) as total_cars FROM cars WHERE position <= 4 GROUP BY train_id), long_car_counts AS (SELECT train_id, COUNT(*) as long_count FROM cars WHERE len='long' GROUP BY train_id), double_sided_3rd AS (SELECT train_id FROM cars WHERE sides='double' AND position=3), rect_head AS (SELECT train_id FROM cars WHERE shape='rectangle' AND position=1), open_roof AS (SELECT train_id, SUM(CASE WHEN roof='none' THEN 1 ELSE 0 END) as count FROM cars GROUP BY train_id) SELECT train.id, train.direction, CASE WHEN t.direction='east' AND tc.total_cars < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars, CASE WHEN lc.long_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars, CASE WHEN ds.train_id IS NOT NULL THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position, CASE WHEN r.train_id IS NOT NULL THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars, COALESCE(or_count.count, 0) AS number_of_open_roof_car FROM train t LEFT JOIN train_counts tc ON t.id = tc.train_id LEFT JOIN long_car_counts lc ON t.id = lc.train_id LEFT JOIN double_sided_3rd ds ON t.id = ds.train_id LEFT JOIN rect_head r ON t.id = r.train_id LEFT JOIN open_roof or_count ON t.id = or_count.train_id ORDER BY train.id"
+    },
+    "error": "binding",
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1398,
+      "generated": 353
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 1,
+    "hint": false,
+    "seed": 61301,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1170,
+      "generated": 7
+    }
+  },
+  {
+    "case": 2,
+    "repeat": 0,
+    "hint": false,
+    "seed": 61200,
+    "action": {
+      "tool": "submit"
+    },
+    "error": null,
+    "built": false,
+    "correct_names": false,
+    "reward_if_submitted": null,
+    "usage": {
+      "input": 1473,
+      "generated": 7
+    }
+  },
+  {
+    "case": 4,
+    "repeat": 1,
+    "hint": true,
+    "seed": 61401,
+    "action": {
+      "tool": "build",
+      "sql": "WITH train_data AS (\n  SELECT \n    train.id,\n    train.direction\n  FROM train\n),\ntrain_car_stats AS (\n  SELECT \n    train.id,\n    (CASE WHEN train.direction='east' AND (SELECT COUNT(*) FROM cars WHERE cars.train_id=train.id) < 4 THEN 1 ELSE 0 END) AS run_east_and_has_less_than_4_cars,\n    (CASE WHEN (SELECT COUNT(*) FROM cars WHERE cars.train_id=train.id AND cars.len='long') > 2 THEN 1 ELSE 0 END) AS has_more_than_2_long_cars,\n    (CASE WHEN EXISTS (SELECT 1 FROM cars WHERE cars.train_id=train.id AND cars.position=3 AND cars.sides='double') THEN 1 ELSE 0 END) AS has_double_sided_cars_in_3rd_position,\n    (CASE WHEN EXISTS (SELECT 1 FROM cars WHERE cars.train_id=train.id AND cars.position=1 AND cars.shape='rectangle') THEN 1 ELSE 0 END) AS has_rectangular_shaped_head_cars,\n    (SELECT COALESCE(SUM(CASE WHEN cars.roof='none' THEN 1 ELSE 0 END), 0) FROM cars WHERE cars.train_id=train.id) AS number_of_open_roof_car\n  FROM train\n)\nSELECT \n  train_data.id AS train_id,\n  train_data.direction,\n  tcs.run_east_and_has_less_than_4_cars,\n  tcs.has_more_than_2_long_cars,\n  tcs.has_double_sided_cars_in_3rd_position,\n  tcs.has_rectangular_shaped_head_cars,\n  tcs.number_of_open_roof_car\nFROM train_data\nJOIN train_car_stats tcs ON train_data.id = tcs.id\nORDER BY train_data.id\n"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 1.0,
+    "usage": {
+      "input": 1398,
+      "generated": 405
+    }
+  },
+  {
+    "case": 0,
+    "repeat": 1,
+    "hint": true,
+    "seed": 61001,
+    "action": {
+      "tool": "build",
+      "sql": "WITH car_stats AS (\n  SELECT \n    train_id,\n    position,\n    shape,\n    len,\n    sides,\n    roof\n  FROM cars\n),\ntrain_metrics AS (\n  SELECT \n    t.id AS train_id,\n    t.direction,\n    -- run_east_and_has_less_than_4_cars\n    CASE WHEN t.direction = 'east' And (SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n    -- has_more_than_2_long_cars\n    CASE WHEN (SELECT SUM(CASE WHEN len = 'long' THEN 1 ELSE 0 END) FROM cars c WHERE c.train_id = t.id) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n    -- has_double_sided_cars_in_3rd_position\n    CASE WHEN (SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id AND c.position = 3 AND c.sides = 'double') > 0 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n    -- has_rectangular_shaped_head_cars\n    CASE WHEN (SELECT COUNT(*) FROM cars c WHERE c.train_id = t.id AND c.position <= 1 AND c.shape = 'rectangle') > 0 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n    -- number_of_open_roof_car\n    (SELECT COALESCE(SUM(CASE WHEN roof = 'none' THEN 1 ELSE 0 END), 0) FROM cars c WHERE c.train_id = t.id) AS number_of_open_roof_car\n  FROM train t\n)\nSELECT \n  train_id,\n  direction,\n  run_east_and_has_less_than_4_cars,\n  has_more_than_2_long_cars,\n  has_double_sided_cars_in_3rd_position,\n  has_rectangular_shaped_head_cars,\n  number_of_open_roof_car\nFROM train_metrics\nORDER BY train_id;"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 1.0,
+    "usage": {
+      "input": 1202,
+      "generated": 475
+    }
+  },
+  {
+    "case": 3,
+    "repeat": 1,
+    "hint": true,
+    "seed": 61301,
+    "action": {
+      "tool": "build",
+      "sql": "SELECT \n  c.train_id,\n  t.direction,\n  CASE WHEN t.direction = 'east' AND COUNT(*) < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n  CASE WHEN SUM(CASE WHEN c.len = 'long' THEN 1 ELSE 0 END) > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n  CASE WHEN EXISTS (SELECT 1 FROM cars c2 WHERE c2.train_id = c.train_id AND c2.position = 3 AND c2.sides = 'double') THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n  CASE WHEN EXISTS (SELECT 1 FROM cars c3 WHERE c3.train_id = c.train_id AND c3.shape = 'rectangle' AND c3.sides = 'not_double') THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n  COALESCE((SELECT COUNT(*) FROM cars c4 WHERE c4.train_id = c.train_id AND c4.roof = 'none'), 0) AS number_of_open_roof_car\nFROM cars c\nJOIN train t ON c.train_id = t.id\nGROUP BY c.train_id, t.direction"
+    },
+    "error": null,
+    "built": true,
+    "correct_names": true,
+    "reward_if_submitted": 0.59,
+    "usage": {
+      "input": 1224,
+      "generated": 283
+    }
+  }
+]

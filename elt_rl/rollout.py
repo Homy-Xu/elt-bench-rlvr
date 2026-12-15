@@ -141,6 +141,9 @@ def play(
     episode=None,
     tool_hints=False,
     guided=False,
+    schema_reminder=False,
+    repair_hints=False,
+    schema_feedback=False,
 ):
     started = time.monotonic()
     if guided:
@@ -149,11 +152,26 @@ def play(
                 "Guided mode requires the standard trains episode without --tool-hints"
             )
         prompt = GUIDED_PROMPT
+    if schema_reminder:
+        if not guided:
+            raise ValueError("The schema reminder requires guided trains mode")
+        prompt += (
+            "\nTable roles for SQL: the input tables are train (singular) and cars. "
+            "trains (plural) is the output. A build can read only inputs and its own CTEs. "
+            "You can query trains after a successful build."
+        )
     episode = (
         episode
         if episode is not None
         else Episode(
-            destination, limit, check_seed, diagnostics, tool_hints=tool_hints, guided=guided
+            destination,
+            limit,
+            check_seed,
+            diagnostics,
+            tool_hints=tool_hints,
+            guided=guided,
+            repair_hints=repair_hints,
+            schema_feedback=schema_feedback,
         )
     )
     if tool_hints:

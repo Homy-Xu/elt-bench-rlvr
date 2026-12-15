@@ -53,3 +53,17 @@ def test_shared_prefix_counted_once():
     assert active == 14 and len(batch) == 14
     with pytest.raises(ValueError, match="current Tinker"):
         make_batch([play(Script(actions(TRANSFORM))), bad])
+
+
+def test_failed_action_credit_preserves_context_and_negative_weights():
+    bad = {"tool": "build", "sql": "SELECT missing FROM train"}
+    correct = actions(TRANSFORM)
+    wrong = actions(TRANSFORM.replace("'none'", "'open'"))
+    runs = [play(TokenScript(seq[:4] + [bad] + seq[4:]), check_seed=10) for seq in (correct, wrong)]
+    full, orig, before = make_batch(runs)
+    masked, adv, after = make_batch(runs, mask_positive_errors=True)
+    assert before == 14 and after == 13 and orig == adv
+    assert len(full) == 14 and len(masked) == 13
+    assert runs[0].turns[4].sample.transition.metrics == {}
+    assert sum(d.loss_fn_inputs["advantages"].to_torch()[-1].item() < 0 for d in masked) == 7
+    assert make_batch(runs)[2] == before

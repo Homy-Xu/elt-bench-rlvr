@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 import random
+import re
 from collections import defaultdict
 from pathlib import Path
 from urllib.request import ProxyHandler, build_opener
@@ -41,6 +42,14 @@ def specification():
         "schema": SCHEMAS,
         "target": (ROOT / "inputs/data_model.yaml").read_text(),
     }
+
+
+def target_columns():
+    """Read the column declarations from the pinned public trains YAML."""
+    columns = re.findall(r"^      - name: (\S+)", specification()["target"], re.MULTILINE)
+    if not columns or len(columns) != len(set(columns)):
+        raise ValueError("Expected distinct target names in the public task")
+    return columns
 
 
 def read_csv(name):

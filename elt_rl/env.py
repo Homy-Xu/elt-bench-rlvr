@@ -144,6 +144,8 @@ class Episode:
         review=False,
         tool_hints=False,
         guided=False,
+        repair_hints=False,
+        schema_feedback=False,
     ):
         self.destination = destination
         self.limit = limit
@@ -154,6 +156,8 @@ class Episode:
         self.inspected = False
         self.tool_hints = tool_hints
         self.guided = guided
+        self.repair_hints = repair_hints
+        self.schema_feedback = schema_feedback
         self.config = {}
         self.db = None
         self.sql = None
@@ -176,12 +180,25 @@ class Episode:
             observation = self._dispatch(action)
         except ActionError as exc:
             observation = {"error": str(exc)}
+            if (
+                self.repair_hints
+                and isinstance(action, dict)
+                and action.get("tool") == "build"
+                and str(exc).startswith("Reference only")
+            ):
+                observation["table_roles"] = (
+                    "The build reads train (singular) and cars. "
+                    "trains (plural) is the output and cannot be an input to its own build. "
+                    "Check table names and retry the build."
+                )
         if not self.done and self.turns >= self.limit:
             self.done = True
             self.result["reason"] = "turn_limit"
         if self.guided and not self.done:
             hint = self._hint()
-            if isinstance(hint, dict):
+            if "missing_columns" in observation:
+                hint = "Rebuild with the exact output column names from inspect before submitting."
+            elif isinstance(hint, dict):
                 hint = "Return this tool call next: " + json.dumps(hint, separators=(",", ":"))
             elif "warnings" in observation:
                 hint = "Review the unmatched literals against observed values and correct the build before submitting."
@@ -249,6 +266,10 @@ class Episode:
                 "returned": len(rows),
                 "materialized": tool == "build",
             }
+            if tool == "build" and self.schema_feedback:
+                missing = [col for col in task.target_columns() if col not in columns]
+                if missing:
+                    result["missing_columns"] = missing
             if tool == "build" and self.diagnostics:
                 warnings = self.db.unmatched_literals(self.sql)
                 if warnings:

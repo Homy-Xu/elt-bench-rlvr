@@ -13,7 +13,7 @@ BLOCKS = ((8101, 211173), (9101, 918273), (10101, 320519))
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--arm", choices=["hints", "guided", "updated"], required=True)
+    parser.add_argument("--arm", choices=["hints", "guided", "updated", "schema"], required=True)
     parser.add_argument("--train-report", type=Path)
     parser.add_argument("--out-dir", type=Path, required=True)
     args = parser.parse_args()
@@ -43,6 +43,8 @@ def main():
         "guided": args.arm != "hints",
         "tool_hints": args.arm == "hints",
     }
+    if args.arm == "schema":
+        config["schema_reminder"] = True
     metadata = {
         "model": MODEL,
         "arm": args.arm,

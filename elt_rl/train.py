@@ -1,5 +1,6 @@
 """On-policy Tinker training. Reuse Cookbook's renderer, packing and group centering."""
 
+import json
 import math
 import secrets
 from collections import defaultdict
@@ -12,7 +13,12 @@ from tinker.auth import tinker_has_credentials
 from tinker_cookbook import model_info, renderers
 from tinker_cookbook.completers import TokensWithLogprobs
 from tinker_cookbook.rl.data_processing import compute_advantages, trajectory_to_data
-from tinker_cookbook.rl.types import Trajectory, TrajectoryGroup, Transition
+from tinker_cookbook.rl.types import (
+    PARSE_ERROR_MASKED_METRIC_KEY,
+    Trajectory,
+    TrajectoryGroup,
+    Transition,
+)
 from tinker_cookbook.tokenizer_utils import get_tokenizer
 
 from .rollout import Sample, collect, entropy, save
@@ -59,7 +65,7 @@ class TinkerPolicy:
         return Sample(text, len(action.tokens), prompt.length, h, transition)
 
 
-def make_batch(runs):
+def make_batch(runs, mask_positive_errors=False):
     """Pack each unique sampled segment once, averaging descendants at a fork."""
     rewards = [r.result["reward"] for r in runs]
     if len(runs) < 2 or max(rewards) == min(rewards):
@@ -86,10 +92,24 @@ def make_batch(runs):
             # Cookbook centers float32 returns. A balanced fork can retain roundoff.
             if abs(weight) < 1e-7:
                 continue
-            traj = Trajectory([t.sample.transition for t in segment], tinker.ModelInput.empty())
+            transitions = []
+            for turn in segment:
+                transition = turn.sample.transition
+                if mask_positive_errors and weight > 0 and "error" in turn.feedback:
+                    # Keep the failed action as context for later repairs. The
+                    # Cookbook mask removes only its own policy-gradient targets.
+                    transition = replace(
+                        transition,
+                        metrics={**transition.metrics, PARSE_ERROR_MASKED_METRIC_KEY: 1.0},
+                    )
+                transitions.append(transition)
+            traj = Trajectory(transitions, tinker.ModelInput.empty())
             for datum in trajectory_to_data(traj, weight, include_provenance=False):
                 inputs = dict(datum.loss_fn_inputs)
-                active += int(inputs.pop("mask").to_torch().sum().item())
+                count = int(inputs.pop("mask").to_torch().sum().item())
+                if not count:
+                    continue
+                active += count
                 datums.append(replace(datum, loss_fn_inputs=inputs))
     if active == 0:
         raise RuntimeError("No assistant tokens carry an advantage")
@@ -120,7 +140,21 @@ def train(args):
     train_cap = getattr(args, "max_train_tokens", None)
     tool_hints = getattr(args, "tool_hints", False)
     guided = getattr(args, "guided", False)
-    if any(n is not None and n < 1 for n in (prompt_cap, train_cap)):
+    repair_hints = getattr(args, "repair_hints", False)
+    schema_feedback = getattr(args, "schema_feedback", False)
+    loss = getattr(args, "loss", "importance_sampling")
+    mask_errors = getattr(args, "mask_positive_errors", False)
+    max_groups = getattr(args, "max_groups", None)
+    total_cap = getattr(args, "max_total_train_tokens", None)
+    match = getattr(args, "match_verifiers", None)
+    seeds = {}
+    if match:
+        prior = json.loads(Path(match).read_text())
+        groups = prior.get("training", prior.get("attempts", []))
+        seeds = {g["seed"]: g["check_seed"] for g in groups}
+        if not all(args.seed + i * 30000 in seeds for i in range(args.steps)):
+            raise ValueError("Missing a first-attempt verifier seed for this run")
+    if any(n is not None and n < 1 for n in (prompt_cap, train_cap, max_groups, total_cap)):
         raise ValueError("Token caps must be positive")
     renderer = make_renderer(model)
     print(f"Opening Tinker LoRA training client for {model}", flush=True)
@@ -137,6 +171,10 @@ def train(args):
         "config": {
             "group": size,
             "rank": 16,
+            "loss": loss,
+            "mask_positive_errors": mask_errors,
+            "max_groups": max_groups,
+            "max_total_train_tokens": total_cap,
             "turns": args.turns,
             "budget": args.budget,
             "temperature": args.temperature,
@@ -146,6 +184,8 @@ def train(args):
             "diagnostics": not args.no_diagnostics,
             "tool_hints": tool_hints,
             "guided": guided,
+            "repair_hints": repair_hints,
+            "schema_feedback": schema_feedback,
             "workers": args.workers,
             "seed": args.seed,
         },
@@ -163,7 +203,9 @@ def train(args):
         )
         for attempt in range(3):
             seed = args.seed + (step * 3 + attempt) * 10000
-            check_seed = secrets.randbits(52)
+            if max_groups is not None and len(history["attempts"]) >= max_groups:
+                raise RuntimeError("Group budget reached before sampling")
+            check_seed = seeds[seed] if seed in seeds else secrets.randbits(52)
             print(f"Step {step + 1}, sampling group {attempt + 1}, seed {seed}", flush=True)
             runs = collect(
                 policy,
@@ -178,9 +220,11 @@ def train(args):
                 diagnostics=not args.no_diagnostics,
                 tool_hints=tool_hints,
                 guided=guided,
+                repair_hints=repair_hints,
+                schema_feedback=schema_feedback,
                 check_seed=check_seed,
             )
-            datums, advantages, active = make_batch(runs)
+            datums, advantages, active = make_batch(runs, mask_positive_errors=mask_errors)
             history["attempts"].append(
                 {
                     "seed": seed,
@@ -199,6 +243,11 @@ def train(args):
             raise RuntimeError("Three constant-reward groups. No update for this step.")
 
         packed = sum(d.model_input.length for d in datums)
+        if (
+            total_cap is not None
+            and packed + sum(s["packed_tokens"] for s in history["steps"]) > total_cap
+        ):
+            raise RuntimeError("Cumulative training token budget exceeded")
         if train_cap is not None and packed > train_cap:
             raise RuntimeError(f"Batch exceeds configured limit: {packed} packed tokens")
         print(f"Training on {active} action tokens, {packed} packed tokens", flush=True)
@@ -207,7 +256,7 @@ def train(args):
         last_id = int(datums[0].loss_fn_inputs["target_tokens"].to_torch()[-1].item())
         probe = probe.append_int(last_id)
         before = fixed_probe(client, probe)
-        backward = trainer.forward_backward(datums, loss_fn="importance_sampling").result()
+        backward = trainer.forward_backward(datums, loss_fn=loss).result()
         if not all(math.isfinite(v) for v in backward.metrics.values()):
             raise RuntimeError("Non-finite training metrics")
         update = trainer.optim_step(optimizer).result()

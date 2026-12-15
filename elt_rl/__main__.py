@@ -33,12 +33,33 @@ def main():
     parser.add_argument("--temperature", type=float, default=0.8)
     parser.add_argument("--key-stdin", action="store_true")
     parser.add_argument("--no-diagnostics", action="store_true")
+    parser.add_argument(
+        "--schema-feedback",
+        action="store_true",
+        help="Report missing public output columns after builds",
+    )
+    parser.add_argument(
+        "--repair-hints", action="store_true", help="Explain table roles on out-of-scope builds"
+    )
     hints.add_argument(
         "--tool-hints", action="store_true", help="Show state-specific JSON tool hints"
     )
     parser.add_argument("--out")
     parser.add_argument("--manifest", type=Path)
     parser.add_argument("--steps", type=int, default=1)
+    parser.add_argument(
+        "--loss", choices=("importance_sampling", "ppo"), default="importance_sampling"
+    )
+    parser.add_argument(
+        "--mask-positive-errors",
+        action="store_true",
+        help="Zero positive advantage on failed tool actions only",
+    )
+    parser.add_argument(
+        "--match-verifiers", type=Path, help="Reuse grader seeds from a previous training report"
+    )
+    parser.add_argument("--max-groups", type=int, help="Cap total sampled groups including ties")
+    parser.add_argument("--max-total-train-tokens", type=int)
     parser.add_argument("--learning-rate", type=float, default=4e-5)
     parser.add_argument(
         "--max-prompt-tokens", type=int, help="Stop before an oversized Tinker request"
@@ -104,6 +125,8 @@ def main():
         diagnostics=not args.no_diagnostics,
         tool_hints=args.tool_hints,
         guided=args.guided,
+        repair_hints=args.repair_hints,
+        schema_feedback=args.schema_feedback,
     )
     reports = [r.report() for r in runs]
     save(
@@ -117,6 +140,8 @@ def main():
             "diagnostics": not args.no_diagnostics,
             "tool_hints": args.tool_hints,
             "guided": args.guided,
+            "repair_hints": args.repair_hints,
+            "schema_feedback": args.schema_feedback,
             "runs": reports,
         },
     )
