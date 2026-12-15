@@ -1,0 +1,889 @@
+{
+  "config": {
+    "model": "gpt-4.1-mini",
+    "size": 8,
+    "source_sha256": "d5d1ba511c7de593b712c108aa440dae2d688ed4b11005e85b41a8f3af54ae05",
+    "seeds": [
+      1001,
+      2001,
+      3001
+    ],
+    "temperature": 0.8,
+    "topk": 5,
+    "tokens_per_leaf": 2304,
+    "turns": 12,
+    "entropy_threshold": 0.02
+  },
+  "groups": {
+    "1001": {
+      "diagnostics_off": {
+        "leaves": 4,
+        "exact": 0,
+        "mean_reward": 0.59,
+        "reward_range": 0.0,
+        "forks": 0,
+        "generated": 1677,
+        "input": 19645,
+        "calls": 28,
+        "replayed_tools": 0
+      },
+      "diagnostics_on": {
+        "leaves": 4,
+        "exact": 3,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 3168,
+        "input": 28244,
+        "calls": 32,
+        "replayed_tools": 0
+      },
+      "independent": {
+        "leaves": 8,
+        "exact": 7,
+        "mean_reward": 0.9487,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 6571,
+        "input": 54745,
+        "calls": 62,
+        "replayed_tools": 0
+      },
+      "random": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 4654,
+        "input": 41278,
+        "calls": 40,
+        "replayed_tools": 22,
+        "points": [
+          3,
+          7,
+          6,
+          6
+        ]
+      },
+      "error": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 4640,
+        "input": 42612,
+        "calls": 40,
+        "replayed_tools": 24,
+        "points": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "entropy": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 6346,
+        "input": 46582,
+        "calls": 44,
+        "replayed_tools": 20,
+        "points": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "2001": {
+      "diagnostics_off": {
+        "leaves": 4,
+        "exact": 0,
+        "mean_reward": 0.5625,
+        "reward_range": 0.11,
+        "forks": 0,
+        "generated": 1865,
+        "input": 19833,
+        "calls": 28,
+        "replayed_tools": 0
+      },
+      "diagnostics_on": {
+        "leaves": 4,
+        "exact": 2,
+        "mean_reward": 0.795,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 3247,
+        "input": 28357,
+        "calls": 32,
+        "replayed_tools": 0
+      },
+      "independent": {
+        "leaves": 8,
+        "exact": 5,
+        "mean_reward": 0.8462,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 6302,
+        "input": 53868,
+        "calls": 62,
+        "replayed_tools": 0
+      },
+      "random": {
+        "leaves": 8,
+        "exact": 5,
+        "mean_reward": 0.8462,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 4645,
+        "input": 43685,
+        "calls": 44,
+        "replayed_tools": 20,
+        "points": [
+          7,
+          3,
+          3,
+          7
+        ]
+      },
+      "error": {
+        "leaves": 8,
+        "exact": 4,
+        "mean_reward": 0.7812,
+        "reward_range": 0.52,
+        "forks": 4,
+        "generated": 4757,
+        "input": 42835,
+        "calls": 40,
+        "replayed_tools": 24,
+        "points": [
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "entropy": {
+        "leaves": 8,
+        "exact": 5,
+        "mean_reward": 0.8462,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 6151,
+        "input": 46285,
+        "calls": 44,
+        "replayed_tools": 20,
+        "points": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "3001": {
+      "diagnostics_off": {
+        "leaves": 4,
+        "exact": 0,
+        "mean_reward": 0.5625,
+        "reward_range": 0.11,
+        "forks": 0,
+        "generated": 1697,
+        "input": 19665,
+        "calls": 28,
+        "replayed_tools": 0
+      },
+      "diagnostics_on": {
+        "leaves": 4,
+        "exact": 3,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 3274,
+        "input": 24450,
+        "calls": 28,
+        "replayed_tools": 0
+      },
+      "independent": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 0,
+        "generated": 6670,
+        "input": 53028,
+        "calls": 60,
+        "replayed_tools": 0
+      },
+      "random": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 5710,
+        "input": 41679,
+        "calls": 39,
+        "replayed_tools": 18,
+        "points": [
+          5,
+          4,
+          5,
+          4
+        ]
+      },
+      "error": {
+        "leaves": 8,
+        "exact": 6,
+        "mean_reward": 0.8975,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 4828,
+        "input": 38132,
+        "calls": 36,
+        "replayed_tools": 20,
+        "points": [
+          6,
+          6,
+          4,
+          4
+        ]
+      },
+      "entropy": {
+        "leaves": 8,
+        "exact": 5,
+        "mean_reward": 0.8462,
+        "reward_range": 0.41,
+        "forks": 4,
+        "generated": 6824,
+        "input": 47303,
+        "calls": 45,
+        "replayed_tools": 16,
+        "points": [
+          5,
+          5,
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "review": [
+    {
+      "seed": 1001,
+      "index": 0,
+      "before": true,
+      "after": false,
+      "extra_tokens": 138,
+      "extra_calls": 4
+    },
+    {
+      "seed": 1001,
+      "index": 1,
+      "before": false,
+      "after": false,
+      "extra_tokens": 142,
+      "extra_calls": 4
+    },
+    {
+      "seed": 1001,
+      "index": 2,
+      "before": true,
+      "after": false,
+      "extra_tokens": 140,
+      "extra_calls": 4
+    },
+    {
+      "seed": 1001,
+      "index": 3,
+      "before": true,
+      "after": false,
+      "extra_tokens": 130,
+      "extra_calls": 4
+    },
+    {
+      "seed": 2001,
+      "index": 0,
+      "before": false,
+      "after": false,
+      "extra_tokens": 139,
+      "extra_calls": 4
+    },
+    {
+      "seed": 2001,
+      "index": 1,
+      "before": true,
+      "after": false,
+      "extra_tokens": 126,
+      "extra_calls": 4
+    },
+    {
+      "seed": 2001,
+      "index": 2,
+      "before": false,
+      "after": false,
+      "extra_tokens": 500,
+      "extra_calls": 4
+    },
+    {
+      "seed": 2001,
+      "index": 3,
+      "before": true,
+      "after": false,
+      "extra_tokens": 115,
+      "extra_calls": 4
+    },
+    {
+      "seed": 3001,
+      "index": 0,
+      "before": false,
+      "after": false,
+      "extra_tokens": 124,
+      "extra_calls": 4
+    },
+    {
+      "seed": 3001,
+      "index": 1,
+      "before": true,
+      "after": false,
+      "extra_tokens": 141,
+      "extra_calls": 4
+    },
+    {
+      "seed": 3001,
+      "index": 2,
+      "before": true,
+      "after": false,
+      "extra_tokens": 563,
+      "extra_calls": 6
+    },
+    {
+      "seed": 3001,
+      "index": 3,
+      "before": true,
+      "after": true,
+      "extra_tokens": 501,
+      "extra_calls": 4
+    }
+  ],
+  "transfer": {
+    "transfer_off": {
+      "human_resources-1001": {
+        "calls": 8,
+        "input": 10874,
+        "generated": 1512,
+        "result": {
+          "reward": 0.9375,
+          "exact": false,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "per_salary_over_20000",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "highest_paid_employee",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 15,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH clean_employee AS (\n  SELECT\n    ssn,\n    lastname,\n    firstname,\n    hiredate,\n    REPLACE(REPLACE(salary, 'US$', ''), ',', '')::FLOAT AS salary,\n    gender,\n    performance,\n    positionid,\n    locationid\n  FROM employee\n),\nclean_position AS (\n  SELECT\n    positionid,\n    positiontitle,\n    educationrequired,\n    REPLACE(REPLACE(minsalary, 'US$', ''), ',', '')::FLOAT AS minsalary,\n    REPLACE(REPLACE(maxsalary, 'US$', ''), ',', '')::FLOAT AS maxsalary\n  FROM position\n),\nposition_stats AS (\n  SELECT\n    p.positionid AS position_id,\n    p.positiontitle AS position_title,\n    p.educationrequired AS education_required,\n    COALESCE(SUM(CASE WHEN ce.performance = 'Poor' THEN 1 ELSE 0 END), 0) AS num_poor_performing_employees,\n    COALESCE(SUM(CASE WHEN ce.gender = 'Female' THEN 1 ELSE 0 END), 0) AS num_female_employees,\n    CASE WHEN COUNT(ce.ssn) = 0 THEN 0 ELSE 100.0 * SUM(CASE WHEN ce.salary > 20000 THEN 1 ELSE 0 END) / COUNT(ce.ssn) END AS per_salary_over_20000,\n    CASE WHEN COUNT(ce.ssn) = 0 THEN 0 ELSE AVG(ce.salary) END AS avg_salary,\n    CASE WHEN MAX(p.maxsalary) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\n  FROM clean_position p\n  LEFT JOIN clean_employee ce ON p.positionid = ce.positionid\n  GROUP BY p.positionid, p.positiontitle, p.educationrequired\n)\nSELECT * FROM position_stats;",
+            "locations": "WITH clean_employee AS (\n  SELECT\n    ssn,\n    lastname,\n    firstname,\n    hiredate,\n    REPLACE(REPLACE(salary, 'US$', ''), ',', '')::FLOAT AS salary,\n    gender,\n    performance,\n    positionid,\n    locationid\n  FROM employee\n),\nlocation_stats AS (\n  SELECT\n    l.locationid AS location_id,\n    l.state AS location_state,\n    l.address AS location_address,\n    COALESCE(COUNT(ce.ssn), 0) AS num_employees,\n    CASE \n      WHEN COUNT(ce.ssn) = 0 THEN NULL\n      ELSE (\n        SELECT firstname || ' ' || lastname\n        FROM clean_employee\n        WHERE locationid = l.locationid\n        ORDER BY salary DESC, lastname ASC\n        LIMIT 1\n      )\n    END AS highest_paid_employee,\n    COALESCE(SUM(CASE WHEN p.positiontitle = 'Trainee' THEN 1 ELSE 0 END), 0) AS num_of_trainee,\n    COALESCE(SUM(CASE WHEN p.positiontitle = 'Account Representative' AND ce.performance = 'Average' THEN 1 ELSE 0 END), 0) AS num_Account_Representatives_with_Average_performance,\n    COALESCE(SUM(CASE WHEN ce.performance = 'Good' THEN 1 ELSE 0 END), 0) AS num_employees_have_good_perfomance\n  FROM location l\n  LEFT JOIN clean_employee ce ON l.locationid = ce.locationid\n  LEFT JOIN position p ON ce.positionid = p.positionid\n  GROUP BY l.locationid, l.state, l.address\n)\nSELECT * FROM location_stats;"
+          }
+        }
+      },
+      "human_resources-2001": {
+        "calls": 10,
+        "input": 19320,
+        "generated": 2834,
+        "result": {
+          "reward": 0.8125,
+          "exact": false,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 13,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH emp_data AS (\n  SELECT\n    e.positionid,\n    CASE WHEN CAST(REPLACE(REPLACE(e.salary, 'US$', ''), ',', '') AS INTEGER) > 20000 THEN 1 ELSE 0 END AS salary_over_20000,\n    CAST(REPLACE(REPLACE(e.salary, 'US$', ''), ',', '') AS INTEGER) AS salary,\n    e.performance,\n    e.gender\n  FROM employee e\n),\n  emp_counts AS (\n    SELECT\n      positionid,\n      COUNT(*) AS total,\n      SUM(CASE WHEN performance = 'Poor' THEN 1 ELSE 0 END) AS num_poor_performing_employees,\n      SUM(CASE WHEN gender = 'Female' THEN 1 ELSE 0 END) AS num_female_employees,\n      SUM(salary_over_20000) AS num_salary_over_20000,\n      AVG(salary) AS avg_salary\n    FROM emp_data\n    GROUP BY positionid\n  ),\n  position_max_salary AS (\n    SELECT\n      positionid,\n      MAX(CAST(REPLACE(REPLACE(maxsalary, 'US$', ''), ',', '') AS INTEGER)) AS max_salary_limit\n    FROM position\n    GROUP BY positionid\n  )\nSELECT\n  p.positionid AS position_id,\n  p.positiontitle AS position_title,\n  p.educationrequired AS education_required,\n  COALESCE(c.num_poor_performing_employees, 0) AS num_poor_performing_employees,\n  COALESCE(c.num_female_employees, 0) AS num_female_employees,\n  CASE WHEN c.total = 0 THEN 0 ELSE CAST(c.num_salary_over_20000 AS FLOAT) / c.total END AS per_salary_over_20000,\n  COALESCE(c.avg_salary, 0) AS avg_salary,\n  CASE WHEN COALESCE(pm.max_salary_limit, 0) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\nFROM position p\nLEFT JOIN emp_counts c ON p.positionid = c.positionid\nLEFT JOIN position_max_salary pm ON p.positionid = pm.positionid;",
+            "locations": "WITH emp_loc AS (\n  SELECT\n    l.locationid AS location_id,\n    l.state AS location_state,\n    l.address AS location_address,\n    e.ssn,\n    e.firstname,\n    e.lastname,\n    e.salary,\n    e.performance,\n    pos.positiontitle\n  FROM location l\n  LEFT JOIN employee e ON l.locationid = e.locationid\n  LEFT JOIN position pos ON e.positionid = pos.positionid\n),\n  emp_counts AS (\n    SELECT\n      location_id,\n      COUNT(ssn) AS num_employees,\n      SUM(CASE WHEN positiontitle = 'Trainee' THEN 1 ELSE 0 END) AS num_of_trainee,\n      SUM(CASE WHEN positiontitle = 'Account Representative' AND performance = 'Average' THEN 1 ELSE 0 END) AS num_Account_Representatives_with_Average_performance,\n      SUM(CASE WHEN performance = 'Good' THEN 1 ELSE 0 END) AS num_employees_have_good_perfomance\n    FROM emp_loc\n    GROUP BY location_id\n  ),\n  highest_paid AS (\n    SELECT\n      location_id,\n      firstname || ' ' || lastname AS highest_paid_employee,\n      salary,\n      lastname,\n      ROW_NUMBER() OVER (PARTITION BY location_id ORDER BY CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS INTEGER) DESC, lastname ASC) AS rn\n    FROM emp_loc\n    WHERE salary IS NOT NULL\n  )\nSELECT\n  l.locationid AS location_id,\n  l.state AS location_state,\n  l.address AS location_address,\n  COALESCE(ec.num_employees, 0) AS num_employees,\n  COALESCE(hp.highest_paid_employee, '') AS highest_paid_employee,\n  COALESCE(ec.num_of_trainee, 0) AS num_of_trainee,\n  COALESCE(ec.num_Account_Representatives_with_Average_performance, 0) AS num_Account_Representatives_with_Average_performance,\n  COALESCE(ec.num_employees_have_good_perfomance, 0) AS num_employees_have_good_perfomance\nFROM location l\nLEFT JOIN emp_counts ec ON l.locationid = ec.location_id\nLEFT JOIN (\n  SELECT location_id, highest_paid_employee\n  FROM highest_paid\n  WHERE rn = 1\n) hp ON l.locationid = hp.location_id;"
+          }
+        }
+      },
+      "human_resources-3001": {
+        "calls": 9,
+        "input": 14044,
+        "generated": 1953,
+        "result": {
+          "reward": 0.875,
+          "exact": false,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "num_female_employees",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 14,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH emp AS (\n  SELECT positionid, \n         CASE WHEN performance = 'Poor' THEN 1 ELSE 0 END AS is_poor, \n         CASE WHEN gender = 'F' THEN 1 ELSE 0 END AS is_female, \n         CASE WHEN CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS DOUBLE) > 20000 THEN 1 ELSE 0 END AS over_20000,\n         CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS DOUBLE) AS salary\n  FROM employee\n)\nSELECT\n  p.positionid AS position_id,\n  p.positiontitle AS position_title,\n  p.educationrequired AS education_required,\n  COALESCE(SUM(e.is_poor), 0) AS num_poor_performing_employees,\n  COALESCE(SUM(e.is_female), 0) AS num_female_employees,\n  CASE WHEN COUNT(e.positionid) = 0 THEN 0 ELSE ROUND(100.0 * SUM(e.over_20000) / COUNT(e.positionid), 2) END AS per_salary_over_20000,\n  CASE WHEN COUNT(e.positionid) = 0 THEN 0 ELSE AVG(e.salary) END AS avg_salary,\n  CASE WHEN MAX(CAST(REPLACE(REPLACE(maxsalary, 'US$', ''), ',', '') AS DOUBLE)) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\nFROM position p\nLEFT JOIN emp e ON p.positionid = e.positionid\nGROUP BY p.positionid, p.positiontitle, p.educationrequired, p.maxsalary\nORDER BY p.positionid",
+            "locations": "WITH emp AS (\n  SELECT e.locationid, \n         e.lastname,\n         CONCAT(e.firstname, ' ', e.lastname) AS full_name,\n         CAST(REPLACE(REPLACE(e.salary, 'US$', ''), ',', '') AS DOUBLE) AS salary,\n         e.positionid,\n         e.performance\n  FROM employee e\n),\nagg AS (\n  SELECT locationid,\n         COUNT(*) AS num_employees,\n         SUM(CASE WHEN positionid = 3 THEN 1 ELSE 0 END) AS num_of_trainee,\n         SUM(CASE WHEN positionid = 1 AND performance = 'Average' THEN 1 ELSE 0 END) AS num_Account_Representatives_with_Average_performance,\n         SUM(CASE WHEN performance = 'Good' THEN 1 ELSE 0 END) AS num_employees_have_good_perfomance\n  FROM employee\n  GROUP BY locationid\n),\nhighest_paid AS (\n  SELECT locationid, full_name\n  FROM (\n    SELECT locationid, full_name, salary, lastname,\n           ROW_NUMBER() OVER (PARTITION BY locationid ORDER BY salary DESC, lastname ASC) AS rn\n    FROM emp\n  ) WHERE rn = 1\n)\nSELECT l.locationid AS location_id,\n       l.state AS location_state,\n       l.address AS location_address,\n       COALESCE(a.num_employees, 0) AS num_employees,\n       COALESCE(h.full_name, '') AS highest_paid_employee,\n       COALESCE(a.num_of_trainee, 0) AS num_of_trainee,\n       COALESCE(a.num_Account_Representatives_with_Average_performance, 0) AS num_Account_Representatives_with_Average_performance,\n       COALESCE(a.num_employees_have_good_perfomance, 0) AS num_employees_have_good_perfomance\nFROM location l\nLEFT JOIN agg a ON l.locationid = a.locationid\nLEFT JOIN highest_paid h ON l.locationid = h.locationid\nORDER BY l.locationid"
+          }
+        }
+      },
+      "world-1001": {
+        "calls": 6,
+        "input": 4045,
+        "generated": 522,
+        "result": {
+          "reward": 0.75,
+          "exact": false,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "num_cities",
+              "gnp_growth_rate",
+              "use_most_widely_used_language_as_official_language"
+            ]
+          },
+          "correct": 6,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH OfficialLanguageMostUsed AS (\n  SELECT 'English' AS language\n),\nCapitalName AS (\n  SELECT c.code AS country_code, ci.name AS capital_name\n  FROM country c\n  LEFT JOIN city ci ON c.capital = ci.id\n),\nCityStats AS (\n  SELECT countrycode,\n         COUNT(*) AS num_cities,\n         MIN(population) AS min_population\n  FROM city\n  GROUP BY countrycode\n),\nCityLeastPop AS (\n  SELECT c.countrycode, c.name\n  FROM city c\n  JOIN CityStats cs ON c.countrycode = cs.countrycode AND c.population = cs.min_population\n  WHERE c.name = (\n    SELECT MIN(name) FROM city WHERE countrycode = c.countrycode AND population = cs.min_population\n  )\n)\nSELECT \n  c.code AS country_code,\n  c.name AS country_name,\n  c.population,\n  COALESCE(capital_name, '') AS capital_name,\n  COALESCE(cs.num_cities, 0) AS num_cities,\n  COALESCE(clp.name, '') AS city_with_least_population,\n  CASE\n    WHEN c.gnpold IS NOT NULL AND c.gnp IS NOT NULL AND c.gnpold != 0 THEN ((c.gnp - c.gnpold) / c.gnpold) * 100\n    ELSE NULL\n  END AS GNP_growth_rate,\n  CASE WHEN EXISTS(\n    SELECT 1 FROM countrylanguage cl\n    JOIN OfficialLanguageMostUsed olm ON cl.language = olm.language\n    WHERE cl.countrycode = c.code AND cl.isofficial = TRUE\n  ) THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN CapitalName cn ON c.code = cn.country_code\nLEFT JOIN CityStats cs ON c.code = cs.countrycode\nLEFT JOIN CityLeastPop clp ON c.code = clp.countrycode;"
+          }
+        }
+      },
+      "world-2001": {
+        "calls": 7,
+        "input": 5018,
+        "generated": 631,
+        "result": {
+          "reward": 0.75,
+          "exact": false,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "num_cities",
+              "city_with_least_population",
+              "gnp_growth_rate"
+            ]
+          },
+          "correct": 6,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH CapitalNames AS (\n  SELECT c.code AS country_code, ci.name AS capital_name\n  FROM country c\n  LEFT JOIN city ci ON c.capital = ci.id\n),\nCityStats AS (\n  SELECT\n    countrycode,\n    COUNT(*) AS num_cities,\n    MIN(population) AS least_population\n  FROM city\n  GROUP BY countrycode\n),\nCityWithLeastPopulation AS (\n  SELECT countrycode, name AS city_with_least_population\n  FROM city c1\n  WHERE population = (\n    SELECT MIN(population) FROM city c2 WHERE c2.countrycode = c1.countrycode\n  )\n  QUALIFY ROW_NUMBER() OVER (PARTITION BY countrycode ORDER BY name ASC) = 1\n),\nGNPGrowth AS (\n  SELECT code AS country_code, \n         CASE WHEN gnpold IS NOT NULL AND gnpold != 0 THEN ((gnp - gnpold) / gnpold) * 100 ELSE NULL END AS GNP_growth_rate\n  FROM country\n),\nOfficialLang AS (\n  SELECT DISTINCT countrycode,\n         CASE WHEN 'English' IN (SELECT language FROM countrylanguage WHERE countrylanguage.countrycode = countrycode AND isofficial = TRUE) THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\n  FROM countrylanguage\n)\nSELECT\n  c.code AS country_code,\n  c.name AS country_name,\n  c.population,\n  COALESCE(capital_name, '') AS capital_name,\n  COALESCE(cs.num_cities, 0) AS num_cities,\n  cwl.city_with_least_population,\n  g.GNP_growth_rate,\n  COALESCE(ol.use_most_widely_used_language_as_official_language, 0) AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN CapitalNames cap ON c.code = cap.country_code\nLEFT JOIN CityStats cs ON c.code = cs.countrycode\nLEFT JOIN CityWithLeastPopulation cwl ON c.code = cwl.countrycode\nLEFT JOIN GNPGrowth g ON c.code = g.country_code\nLEFT JOIN OfficialLang ol ON c.code = ol.countrycode\nORDER BY c.code"
+          }
+        }
+      },
+      "world-3001": {
+        "calls": 6,
+        "input": 4076,
+        "generated": 559,
+        "result": {
+          "reward": 0.0,
+          "exact": false,
+          "passed": {
+            "countries": []
+          },
+          "correct": 0,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH CapitalCities AS (\n    SELECT c.code AS country_code, ci.name AS capital_name\n    FROM country c\n    LEFT JOIN city ci ON c.capital = ci.id\n),\nCityStats AS (\n    SELECT \n        countrycode AS country_code,\n        COUNT(*) AS num_cities,\n        MIN(population) AS min_population\n    FROM city\n    GROUP BY countrycode\n),\nCityWithLeastPopulation AS (\n    SELECT c1.countrycode AS country_code, c1.name AS city_with_least_population\n    FROM city c1\n    JOIN CityStats cs ON c1.countrycode = cs.country_code AND c1.population = cs.min_population\n    WHERE c1.name = (\n        SELECT MIN(c2.name) FROM city c2 WHERE c2.countrycode = c1.countrycode AND c2.population = cs.min_population\n    )\n),\nGnpGrowth AS (\n    SELECT code AS country_code, \n           CASE WHEN gnpold IS NOT NULL AND gnpold != 0 THEN ((gnp - gnpold) / gnpold) * 100 ELSE NULL END AS GNP_growth_rate\n    FROM country\n),\nOfficialLanguages AS (\n    SELECT countrycode AS country_code, language\n    FROM countrylanguage\n    WHERE isofficial = TRUE\n)\nSELECT \n    c.code AS country_code,\n    c.name AS country_name,\n    c.population,\n    COALESCE(cc.capital_name, NULL) AS capital_name,\n    COALESCE(cs.num_cities, 0) AS num_cities,\n    cw.city_with_least_population,\n    gg.GNP_growth_rate,\n    CASE WHEN ol.language = 'English' THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN CapitalCities cc ON c.code = cc.country_code\nLEFT JOIN CityStats cs ON c.code = cs.country_code\nLEFT JOIN CityWithLeastPopulation cw ON c.code = cw.country_code\nLEFT JOIN GnpGrowth gg ON c.code = gg.country_code\nLEFT JOIN OfficialLanguages ol ON c.code = ol.country_code\nORDER BY country_code"
+          }
+        }
+      }
+    },
+    "transfer_on": {
+      "human_resources-1001": {
+        "calls": 10,
+        "input": 20185,
+        "generated": 2841,
+        "result": {
+          "reward": 1.0,
+          "exact": true,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "num_female_employees",
+              "per_salary_over_20000",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "highest_paid_employee",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 16,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH cleaned_employee AS (\n  SELECT\n    ssn,\n    lastname,\n    firstname,\n    hiredate,\n    REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS salary_str,\n    CAST(REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS FLOAT) AS salary,\n    CASE WHEN gender = 'F' THEN 'Female' WHEN gender = 'M' THEN 'Male' ELSE NULL END AS gender,\n    performance,\n    positionid,\n    locationid\n  FROM employee\n),\nposition_stats AS (\n  SELECT\n    p.positionid AS position_id,\n    p.positiontitle AS position_title,\n    p.educationrequired AS education_required,\n    COALESCE(SUM(CASE WHEN e.performance = 'Poor' THEN 1 ELSE 0 END), 0) AS num_poor_performing_employees,\n    COALESCE(SUM(CASE WHEN e.gender = 'Female' THEN 1 ELSE 0 END), 0) AS num_female_employees,\n    CASE WHEN COUNT(e.ssn) = 0 THEN 0 ELSE 100.0 * SUM(CASE WHEN e.salary > 20000 THEN 1 ELSE 0 END) / COUNT(e.ssn) END AS per_salary_over_20000,\n    AVG(e.salary) AS avg_salary,\n    CASE WHEN MAX(CAST(REPLACE(REPLACE(p.maxsalary, 'US$', ''), ',', '') AS FLOAT)) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\n  FROM position p\n  LEFT JOIN cleaned_employee e ON p.positionid = e.positionid\n  GROUP BY p.positionid, p.positiontitle, p.educationrequired\n)\nSELECT * FROM position_stats\n",
+            "locations": "WITH cleaned_employee AS (\n  SELECT\n    ssn,\n    lastname,\n    firstname,\n    hiredate,\n    REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS salary_str,\n    CAST(REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS FLOAT) AS salary,\n    CASE WHEN gender = 'F' THEN 'Female' WHEN gender = 'M' THEN 'Male' ELSE NULL END AS gender,\n    performance,\n    positionid,\n    locationid\n  FROM employee\n),\nhighest_paid_employee AS (\n  SELECT\n    e.locationid AS location_id,\n    e.firstname || ' ' || e.lastname AS full_name,\n    e.salary,\n    e.lastname\n  FROM cleaned_employee e\n  WHERE e.salary = (\n    SELECT MAX(salary) FROM cleaned_employee e2 WHERE e2.locationid = e.locationid\n  )\n),\nhighest_paid_employee_ranked AS (\n  SELECT location_id, full_name FROM (\n    SELECT *, ROW_NUMBER() OVER (PARTITION BY location_id ORDER BY salary DESC, lastname ASC) AS rn\n    FROM highest_paid_employee\n  ) WHERE rn = 1\n),\nlocation_aggregates AS (\n  SELECT\n    l.locationid AS location_id,\n    l.state AS location_state,\n    l.address AS location_address,\n    COALESCE(COUNT(e.ssn), 0) AS num_employees,\n    hpe.full_name AS highest_paid_employee,\n    COALESCE(SUM(CASE WHEN p.positiontitle = 'Trainee' THEN 1 ELSE 0 END), 0) AS num_of_trainee,\n    COALESCE(SUM(CASE WHEN p.positiontitle = 'Account Representative' AND e.performance = 'Average' THEN 1 ELSE 0 END), 0) AS num_Account_Representatives_with_Average_performance,\n    COALESCE(SUM(CASE WHEN e.performance = 'Good' THEN 1 ELSE 0 END), 0) AS num_employees_have_good_perfomance\n  FROM location l\n  LEFT JOIN cleaned_employee e ON l.locationid = e.locationid\n  LEFT JOIN position p ON e.positionid = p.positionid\n  LEFT JOIN highest_paid_employee_ranked hpe ON l.locationid = hpe.location_id\n  GROUP BY l.locationid, l.state, l.address, hpe.full_name\n)\nSELECT * FROM location_aggregates\n"
+          }
+        }
+      },
+      "human_resources-2001": {
+        "calls": 10,
+        "input": 20023,
+        "generated": 2785,
+        "result": {
+          "reward": 1.0,
+          "exact": true,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "num_female_employees",
+              "per_salary_over_20000",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "highest_paid_employee",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 16,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH emp_data AS (\n  SELECT\n    positionid,\n    CASE WHEN CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS INTEGER) > 20000 THEN 1 ELSE 0 END AS salary_over_20000,\n    CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS INTEGER) AS salary,\n    CASE WHEN gender = 'F' THEN 1 ELSE 0 END AS is_female,\n    CASE WHEN performance = 'Poor' THEN 1 ELSE 0 END AS poor_perf\n  FROM employee\n),\np_counts AS (\n  SELECT\n    positionid,\n    COUNT(*) AS total_employees,\n    SUM(poor_perf) AS num_poor_performing_employees,\n    SUM(is_female) AS num_female_employees,\n    AVG(salary) AS avg_salary,\n    SUM(salary_over_20000) * 100.0 / NULLIF(COUNT(*), 0) AS per_salary_over_20000\n  FROM emp_data\n  GROUP BY positionid\n),\npos_max_salary AS (\n  SELECT\n    positionid,\n    MAX(CAST(REPLACE(REPLACE(maxsalary, 'US$', ''), ',', '') AS INTEGER)) AS max_position_salary\n  FROM position\n  GROUP BY positionid\n)\nSELECT\n  p.positionid AS position_id,\n  p.positiontitle AS position_title,\n  p.educationrequired AS education_required,\n  COALESCE(pcount.num_poor_performing_employees, 0) AS num_poor_performing_employees,\n  COALESCE(pcount.num_female_employees, 0) AS num_female_employees,\n  COALESCE(pcount.per_salary_over_20000, 0) AS per_salary_over_20000,\n  COALESCE(pcount.avg_salary, 0) AS avg_salary,\n  CASE WHEN COALESCE(pm.max_position_salary, 0) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\nFROM position p\nLEFT JOIN p_counts pcount ON p.positionid = pcount.positionid\nLEFT JOIN pos_max_salary pm ON p.positionid = pm.positionid\nORDER BY p.positionid",
+            "locations": "WITH emp_counts AS (\n  SELECT\n    locationid,\n    COUNT(*) AS num_employees,\n    SUM(CASE WHEN positionid = 3 THEN 1 ELSE 0 END) AS num_of_trainee,\n    SUM(CASE WHEN positionid = 1 AND performance = 'Average' THEN 1 ELSE 0 END) AS num_Account_Representatives_with_Average_performance,\n    SUM(CASE WHEN performance = 'Good' THEN 1 ELSE 0 END) AS num_employees_have_good_perfomance\n  FROM employee\n  GROUP BY locationid\n),\nhighest_paid_emp AS (\n  SELECT\n    locationid,\n    firstname || ' ' || lastname AS full_name,\n    salary,\n    ROW_NUMBER() OVER (PARTITION BY locationid ORDER BY CAST(REPLACE(REPLACE(salary, 'US$', ''), ',', '') AS INTEGER) DESC, lastname ASC) AS rn\n  FROM employee\n)\nSELECT\n  l.locationid AS location_id,\n  l.state AS location_state,\n  l.address AS location_address,\n  COALESCE(ec.num_employees, 0) AS num_employees,\n  hp.full_name AS highest_paid_employee,\n  COALESCE(ec.num_of_trainee, 0) AS num_of_trainee,\n  COALESCE(ec.num_Account_Representatives_with_Average_performance, 0) AS num_Account_Representatives_with_Average_performance,\n  COALESCE(ec.num_employees_have_good_perfomance, 0) AS num_employees_have_good_perfomance\nFROM location l\nLEFT JOIN emp_counts ec ON l.locationid = ec.locationid\nLEFT JOIN (\n  SELECT locationid, full_name FROM highest_paid_emp WHERE rn = 1\n) hp ON l.locationid = hp.locationid\nORDER BY l.locationid"
+          }
+        }
+      },
+      "human_resources-3001": {
+        "calls": 8,
+        "input": 11946,
+        "generated": 1908,
+        "result": {
+          "reward": 0.9375,
+          "exact": false,
+          "passed": {
+            "positions": [
+              "position_id",
+              "position_title",
+              "education_required",
+              "num_poor_performing_employees",
+              "num_female_employees",
+              "avg_salary",
+              "has_maximum_salary_no_more_than_70000"
+            ],
+            "locations": [
+              "location_id",
+              "location_state",
+              "location_address",
+              "num_employees",
+              "highest_paid_employee",
+              "num_of_trainee",
+              "num_account_representatives_with_average_performance",
+              "num_employees_have_good_perfomance"
+            ]
+          },
+          "correct": 15,
+          "total": 16
+        },
+        "manifest": {
+          "task_id": "human_resources",
+          "streams": {
+            "location": "csv",
+            "position": "csv",
+            "employee": "csv"
+          },
+          "models": {
+            "positions": "WITH clean_employee AS (\n  SELECT ssn, lastname, firstname, hiredate, \n         REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS salary_clean,\n         CASE WHEN gender = 'F' THEN 'Female' WHEN gender = 'M' THEN 'Male' ELSE gender END AS gender_clean,\n         performance, positionid, locationid\n  FROM employee\n), emp AS (\n  SELECT positionid,\n         COUNT(CASE WHEN performance = 'Poor' THEN 1 END) AS num_poor_performing_employees,\n         COUNT(CASE WHEN gender_clean = 'Female' THEN 1 END) AS num_female_employees,\n         COUNT(*) AS total_employees,\n         COUNT(CASE WHEN CAST(salary_clean AS DOUBLE) > 20000 THEN 1 END) AS salary_over_20000_count,\n         AVG(CAST(salary_clean AS DOUBLE)) AS avg_salary\n  FROM clean_employee\n  GROUP BY positionid\n)\nSELECT p.positionid AS position_id,\n       p.positiontitle AS position_title,\n       p.educationrequired AS education_required,\n       COALESCE(e.num_poor_performing_employees, 0) AS num_poor_performing_employees,\n       COALESCE(e.num_female_employees, 0) AS num_female_employees,\n       CASE WHEN e.total_employees IS NULL OR e.total_employees = 0 THEN 0 ELSE (e.salary_over_20000_count * 1.0 / e.total_employees) END AS per_salary_over_20000,\n       COALESCE(e.avg_salary, 0) AS avg_salary,\n       CASE WHEN CAST(REPLACE(REPLACE(REPLACE(p.maxsalary, 'US$', ''), ',', ''), '.00', '') AS DOUBLE) <= 70000 THEN 1 ELSE 0 END AS has_maximum_salary_no_more_than_70000\nFROM position p\nLEFT JOIN emp e ON p.positionid = e.positionid\nORDER BY position_id",
+            "locations": "WITH clean_employee AS (\n  SELECT ssn, lastname, firstname, hiredate, \n         REPLACE(REPLACE(REPLACE(salary, 'US$', ''), ',', ''), '.00', '') AS salary_clean,\n         gender, performance, positionid, locationid\n  FROM employee\n), emp AS (\n  SELECT locationid,\n         COUNT(*) AS num_employees,\n         MAX(CAST(salary_clean AS DOUBLE)) AS max_salary\n  FROM clean_employee\n  GROUP BY locationid\n), highest_paid_emp AS (\n  SELECT e.locationid, e.firstname || ' ' || e.lastname AS full_name, \n         CAST(REPLACE(REPLACE(REPLACE(e.salary, 'US$', ''), ',', ''), '.00', '') AS DOUBLE) AS salary_clean\n  FROM employee e\n), highest_paid AS (\n  SELECT h.locationid, h.full_name\n  FROM highest_paid_emp h\n  INNER JOIN (\n    SELECT locationid, MAX(salary_clean) AS max_sal\n    FROM highest_paid_emp\n    GROUP BY locationid\n  ) m ON h.locationid = m.locationid AND h.salary_clean = m.max_sal\n), ranked AS (\n  SELECT locationid, full_name,\n         ROW_NUMBER() OVER (PARTITION BY locationid ORDER BY full_name ASC) as rn\n  FROM highest_paid\n), trainees AS (\n  SELECT locationid, COUNT(*) AS num_of_trainee\n  FROM clean_employee\n  JOIN position p ON clean_employee.positionid = p.positionid\n  WHERE p.positiontitle = 'Trainee'\n  GROUP BY locationid\n), account_avg_perf AS (\n  SELECT locationid, COUNT(*) AS num_Account_Representatives_with_Average_performance\n  FROM clean_employee\n  JOIN position p ON clean_employee.positionid = p.positionid\n  WHERE p.positiontitle = 'Account Representative' AND performance = 'Average'\n  GROUP BY locationid\n), good_perf AS (\n  SELECT locationid, COUNT(*) AS num_employees_have_good_perfomance\n  FROM clean_employee\n  WHERE performance = 'Good'\n  GROUP BY locationid\n)\nSELECT l.locationid AS location_id,\n       l.state AS location_state,\n       l.address AS location_address,\n       COALESCE(e.num_employees, 0) AS num_employees,\n       r.full_name AS highest_paid_employee,\n       COALESCE(t.num_of_trainee, 0) AS num_of_trainee,\n       COALESCE(a.num_Account_Representatives_with_Average_performance, 0) AS num_Account_Representatives_with_Average_performance,\n       COALESCE(g.num_employees_have_good_perfomance, 0) AS num_employees_have_good_perfomance\nFROM location l\nLEFT JOIN emp e ON l.locationid = e.locationid\nLEFT JOIN ranked r ON l.locationid = r.locationid AND r.rn = 1\nLEFT JOIN trainees t ON l.locationid = t.locationid\nLEFT JOIN account_avg_perf a ON l.locationid = a.locationid\nLEFT JOIN good_perf g ON l.locationid = g.locationid\nORDER BY location_id"
+          }
+        }
+      },
+      "world-1001": {
+        "calls": 6,
+        "input": 4019,
+        "generated": 496,
+        "result": {
+          "reward": 0.75,
+          "exact": false,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "num_cities",
+              "gnp_growth_rate",
+              "use_most_widely_used_language_as_official_language"
+            ]
+          },
+          "correct": 6,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH\ntotal_cities AS (\n    SELECT countrycode, COUNT(*) AS num_cities\n    FROM city\n    GROUP BY countrycode\n),\ncity_least_pop AS (\n    SELECT countrycode, name AS city_with_least_population\n    FROM (\n        SELECT countrycode, name, population,\n               ROW_NUMBER() OVER (PARTITION BY countrycode ORDER BY population ASC, name ASC) AS rn\n        FROM city\n    ) WHERE rn = 1\n),\ncapital_city AS (\n    SELECT c.code AS country_code, ci.name AS capital_name\n    FROM country c\n    LEFT JOIN city ci ON ci.id = c.capital\n)\nSELECT\n    c.code AS country_code,\n    c.name AS country_name,\n    c.population,\n    COALESCE(capital_city.capital_name, '') AS capital_name,\n    COALESCE(total_cities.num_cities, 0) AS num_cities,\n    COALESCE(city_least_pop.city_with_least_population, '') AS city_with_least_population,\n    CASE WHEN c.gnpold IS NOT NULL AND c.gnp IS NOT NULL AND c.gnpold != 0 THEN ((c.gnp - c.gnpold) / c.gnpold) * 100 ELSE NULL END AS GNP_growth_rate,\n    CASE WHEN EXISTS (\n        SELECT 1\n        FROM countrylanguage cl\n        WHERE cl.countrycode = c.code\n          AND cl.isofficial = TRUE\n          AND cl.language = 'English'\n    ) THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN total_cities ON total_cities.countrycode = c.code\nLEFT JOIN city_least_pop ON city_least_pop.countrycode = c.code\nLEFT JOIN capital_city ON capital_city.country_code = c.code;"
+          }
+        }
+      },
+      "world-2001": {
+        "calls": 16,
+        "input": 28332,
+        "generated": 2258,
+        "result": {
+          "reward": 0.0,
+          "exact": false,
+          "reason": "turn_limit"
+        },
+        "manifest": null
+      },
+      "world-3001": {
+        "calls": 16,
+        "input": 25109,
+        "generated": 1938,
+        "result": {
+          "reward": 0.0,
+          "exact": false,
+          "reason": "turn_limit"
+        },
+        "manifest": null
+      }
+    },
+    "world_fix": {
+      "world-1001": {
+        "calls": 6,
+        "input": 4019,
+        "generated": 496,
+        "result": {
+          "reward": 0.75,
+          "exact": false,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "num_cities",
+              "gnp_growth_rate",
+              "use_most_widely_used_language_as_official_language"
+            ]
+          },
+          "correct": 6,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH\ntotal_cities AS (\n    SELECT countrycode, COUNT(*) AS num_cities\n    FROM city\n    GROUP BY countrycode\n),\ncity_least_pop AS (\n    SELECT countrycode, name AS city_with_least_population\n    FROM (\n        SELECT countrycode, name, population,\n               ROW_NUMBER() OVER (PARTITION BY countrycode ORDER BY population ASC, name ASC) AS rn\n        FROM city\n    ) WHERE rn = 1\n),\ncapital_city AS (\n    SELECT c.code AS country_code, ci.name AS capital_name\n    FROM country c\n    LEFT JOIN city ci ON ci.id = c.capital\n)\nSELECT\n    c.code AS country_code,\n    c.name AS country_name,\n    c.population,\n    COALESCE(capital_city.capital_name, '') AS capital_name,\n    COALESCE(total_cities.num_cities, 0) AS num_cities,\n    COALESCE(city_least_pop.city_with_least_population, '') AS city_with_least_population,\n    CASE WHEN c.gnpold IS NOT NULL AND c.gnp IS NOT NULL AND c.gnpold != 0 THEN ((c.gnp - c.gnpold) / c.gnpold) * 100 ELSE NULL END AS GNP_growth_rate,\n    CASE WHEN EXISTS (\n        SELECT 1\n        FROM countrylanguage cl\n        WHERE cl.countrycode = c.code\n          AND cl.isofficial = TRUE\n          AND cl.language = 'English'\n    ) THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN total_cities ON total_cities.countrycode = c.code\nLEFT JOIN city_least_pop ON city_least_pop.countrycode = c.code\nLEFT JOIN capital_city ON capital_city.country_code = c.code;"
+          }
+        }
+      },
+      "world-2001": {
+        "calls": 6,
+        "input": 5261,
+        "generated": 985,
+        "result": {
+          "reward": 1.0,
+          "exact": true,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "capital_name",
+              "num_cities",
+              "city_with_least_population",
+              "gnp_growth_rate",
+              "use_most_widely_used_language_as_official_language"
+            ]
+          },
+          "correct": 8,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH city_counts AS (\n    SELECT countrycode, COUNT(*) AS num_cities\n    FROM city\n    GROUP BY countrycode\n),\nleast_pop_city AS (\n    SELECT c1.countrycode, c1.name AS city_with_least_population\n    FROM city c1\n    JOIN (\n        SELECT countrycode, MIN(population) AS min_pop\n        FROM city\n        GROUP BY countrycode\n    ) c2 ON c1.countrycode = c2.countrycode AND c1.population = c2.min_pop\n),\nleast_pop_city_final AS (\n    SELECT countrycode, MIN(city_with_least_population) AS city_with_least_population\n    FROM least_pop_city\n    GROUP BY countrycode\n),\nmost_official_language AS (\n    SELECT language\n    FROM countrylanguage\n    WHERE isofficial = TRUE\n    GROUP BY language\n    ORDER BY COUNT(DISTINCT countrycode) DESC\n    LIMIT 1\n),\ncountry_gnp_growth AS (\n    SELECT code AS country_code,\n           CASE WHEN gnpold IS NULL OR gnpold = 0 THEN NULL\n                ELSE 100.0 * (gnp - gnpold) / gnpold END AS GNP_growth_rate\n    FROM country\n)\nSELECT\n    co.code AS country_code,\n    co.name AS country_name,\n    co.population,\n    ci.name AS capital_name,\n    COALESCE(cc.num_cities, 0) AS num_cities,\n    lpc.city_with_least_population,\n    cgg.GNP_growth_rate AS gnp_growth_rate,\n    CASE WHEN co.code IN (\n            SELECT countrycode FROM countrylanguage WHERE language = (SELECT language FROM most_official_language) AND isofficial = TRUE\n         ) THEN 1 ELSE 0 END AS use_most_widely_used_language_as_official_language\nFROM country co\nLEFT JOIN city ci ON ci.id = co.capital\nLEFT JOIN city_counts cc ON cc.countrycode = co.code\nLEFT JOIN least_pop_city_final lpc ON lpc.countrycode = co.code\nLEFT JOIN country_gnp_growth cgg ON cgg.country_code = co.code\nORDER BY co.code;"
+          }
+        }
+      },
+      "world-3001": {
+        "calls": 8,
+        "input": 7307,
+        "generated": 1079,
+        "result": {
+          "reward": 1.0,
+          "exact": true,
+          "passed": {
+            "countries": [
+              "country_code",
+              "country_name",
+              "population",
+              "capital_name",
+              "num_cities",
+              "city_with_least_population",
+              "gnp_growth_rate",
+              "use_most_widely_used_language_as_official_language"
+            ]
+          },
+          "correct": 8,
+          "total": 8
+        },
+        "manifest": {
+          "task_id": "world",
+          "streams": {
+            "city": "csv",
+            "country": "csv",
+            "countrylanguage": "csv"
+          },
+          "models": {
+            "countries": "WITH city_counts AS (\n    SELECT countrycode, COUNT(*) AS num_cities\n    FROM city\n    GROUP BY countrycode\n),\ncity_least_pop AS (\n    SELECT countrycode, name AS city_with_least_population\n    FROM (\n        SELECT countrycode, name, population,\n               ROW_NUMBER() OVER (PARTITION BY countrycode ORDER BY population ASC, name ASC) AS rn\n        FROM city\n    ) WHERE rn = 1\n),\ngnp_growth AS (\n    SELECT code, \n           CASE\n               WHEN gnpold IS NOT NULL AND gnp IS NOT NULL AND gnpold != 0 THEN ((gnp - gnpold) / gnpold) * 100\n               ELSE NULL\n           END AS GNP_growth_rate\n    FROM country\n),\nlanguage_popularity AS (\n    SELECT language, COUNT(DISTINCT countrycode) AS num_countries\n    FROM countrylanguage\n    WHERE isofficial = TRUE\n    GROUP BY language\n    ORDER BY num_countries DESC\n    LIMIT 1\n),\nofficial_language_flags AS (\n    SELECT cl.countrycode, \n           MAX(CASE WHEN cl.language = (SELECT language FROM language_popularity) THEN 1 ELSE 0 END) AS has_most_widely_used_language\n    FROM countrylanguage cl\n    WHERE cl.isofficial = TRUE\n    GROUP BY cl.countrycode\n)\nSELECT\n    c.code AS country_code,\n    c.name AS country_name,\n    c.population,\n    cap.name AS capital_name,\n    COALESCE(cc.num_cities, 0) AS num_cities,\n    clp.city_with_least_population,\n    g.GNP_growth_rate,\n    COALESCE(olf.has_most_widely_used_language, 0) AS use_most_widely_used_language_as_official_language\nFROM country c\nLEFT JOIN city cap ON cap.id = c.capital\nLEFT JOIN city_counts cc ON cc.countrycode = c.code\nLEFT JOIN city_least_pop clp ON clp.countrycode = c.code\nLEFT JOIN gnp_growth g ON g.code = c.code\nLEFT JOIN official_language_flags olf ON olf.countrycode = c.code\nORDER BY c.code;"
+          }
+        }
+      }
+    }
+  }
+}

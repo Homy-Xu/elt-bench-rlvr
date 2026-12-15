@@ -1,0 +1,240 @@
+COUNTRY_CODE,COUNTRY_NAME,POPULATION,CAPITAL_NAME,NUM_CITIES,CITY_WITH_LEAST_POPULATION,GNP_GROWTH_RATE,USE_MOST_WIDELY_USED_LANGUAGE_AS_OFFICIAL_LANGUAGE
+GMB,Gambia,1305000,Banjul,2,Banjul,-1.5384615384615385,0
+KHM,Cambodia,11168000,Phnom Penh,3,Siem Reap,-9.682539682539682,0
+CRI,Costa Rica,4023000,San José,1,San José,4.806805370503229,0
+BLR,Belarus,10236000,Minsk,16,Molodetšno,,0
+VEN,Venezuela,24170000,Caracas,41,El Limón,7.450754234796571,0
+RWA,Rwanda,7733000,Kigali,1,Kigali,9.286097691894794,0
+SLE,Sierra Leone,4854000,Freetown,1,Freetown,-13.053613053613054,0
+GRL,Greenland,56000,Nuuk,1,Nuuk,,0
+ABW,Aruba,103000,Oranjestad,1,Oranjestad,4.4136191677175285,0
+SVK,Slovakia,5398700,Bratislava,3,Prešov,5.870861608060868,0
+TON,Tonga,99000,Nuku´alofa,1,Nuku´alofa,-14.117647058823529,1
+BEN,Benin,6097000,Porto-Novo,4,Parakou,10.0887435777674,0
+LSO,Lesotho,2153000,Maseru,1,Maseru,-8.613264427217915,1
+SLV,El Salvador,6276000,San Salvador,7,Apopa,5.89127912166384,0
+SEN,Senegal,9481000,Dakar,9,Diourbel,5.39409951563188,0
+MOZ,Mozambique,19680000,Maputo,12,Maxixe,6.639616377720398,0
+COG,Congo,2943000,Brazzaville,2,Pointe-Noire,-7.826847398338435,0
+MYT,Mayotte,149000,Mamoutzou,1,Mamoutzou,,0
+HRV,Croatia,4473000,Zagreb,4,Osijek,4.704663212435233,0
+PER,Peru,25662000,Lima,22,Castilla,-1.6046390329211795,0
+HTI,Haiti,8222000,Port-au-Prince,4,Le-Cap-Haïtien,11.329256517541037,0
+PNG,Papua New Guinea,4807000,Port Moresby,1,Port Moresby,-21.175726927939316,0
+PLW,Palau,19000,Koror,1,Koror,,1
+PAK,Pakistan,156483000,Islamabad,59,Nowshera,4.679840817093375,0
+TTO,Trinidad and Tobago,1295000,Port-of-Spain,2,Port-of-Spain,6.221237429691495,0
+AND,Andorra,78000,Andorra la Vella,1,Andorra la Vella,,0
+CHE,Switzerland,7160400,Bern,5,Lausanne,3.2746044390297238,0
+BLZ,Belize,241000,Belmopan,2,Belmopan,2.272727272727273,1
+CCK,Cocos (Keeling) Islands,600,West Island,2,West Island,,1
+COM,Comoros,578000,Moroni,1,Moroni,0.9172208209126347,0
+ZAF,South Africa,40377000,Pretoria,44,Ladysmith,-9.576890899513526,1
+STP,Sao Tome and Principe,147000,São Tomé,1,São Tomé,,0
+SGP,Singapore,3567000,Singapore,1,Singapore,-10.19020328495193,0
+MAC,Macao,473000,Macao,1,Macao,-3.2154882154882154,0
+ESH,Western Sahara,293000,El-Aaiún,1,El-Aaiún,,0
+AUS,Australia,18886000,Canberra,14,Cairns,-10.620471302661416,1
+FLK,Falkland Islands,2000,Stanley,1,Stanley,,1
+MNP,Northern Mariana Islands,78000,Garapan,1,Garapan,,1
+TCD,Chad,7651000,N´Djaména,2,Moundou,9.618874773139746,0
+YUG,Yugoslavia,10640000,Beograd,8,Prizren,,0
+NRU,Nauru,12000,Yaren,2,Yaren,,1
+TZA,Tanzania,33517000,Dodoma,10,Tabora,8.351380617217108,0
+BEL,Belgium,10239000,Bruxelles [Brussel],9,Mons,2.3595192418056308,0
+PHL,Philippines,75967000,Manila,136,Ligao,-20.831965369228712,0
+MKD,Macedonia,2024000,Skopje,1,Skopje,-11.540469973890339,0
+UKR,Ukraine,50456000,Kyiv,57,Brovary,-15.11564708013769,0
+SAU,Saudi Arabia,21607000,Riyadh,24,Najran,-5.83973565207873,0
+IRN,Iran,67702000,Teheran,67,Qomsheh,22.22589930752852,0
+TJK,Tajikistan,6188000,Dushanbe,2,Khujand,88.4469696969697,0
+BDI,Burundi,6695000,Bujumbura,1,Bujumbura,-8.044806517311608,0
+GUF,French Guiana,181000,Cayenne,1,Cayenne,,0
+CUB,Cuba,11201000,La Habana,14,Ciego de Ávila,-5.402396352454671,0
+PAN,Panama,2856000,Ciudad de Panamá,2,San Miguelito,4.954022988505747,0
+TCA,Turks and Caicos Islands,17000,Cockburn Town,1,Cockburn Town,,1
+MUS,Mauritius,1158000,Port-Louis,3,Vacoas-Phoenix,1.5527950310559007,0
+KGZ,Kyrgyzstan,4699000,Bishkek,2,Osh,-7.979626485568761,0
+CZE,Czech Republic,10278100,Praha,10,Pardubice,5.726694467398198,0
+CPV,Cape Verde,428000,Praia,1,Praia,3.5714285714285716,0
+BTN,Bhutan,2124000,Thimphu,1,Thimphu,-2.8720626631853787,0
+CXR,Christmas Island,2500,Flying Fish Cove,1,Flying Fish Cove,,1
+BRB,Barbados,270000,Bridgetown,1,Bridgetown,1.6925892040256176,1
+PRT,Portugal,9997600,Lisboa,5,Braga,3.741200199739555,0
+REU,Réunion,699000,Saint-Denis,1,Saint-Denis,3.743114672008012,0
+NFK,Norfolk Island,2000,Kingston,1,Kingston,,1
+TUV,Tuvalu,12000,Funafuti,1,Funafuti,,1
+IRQ,Iraq,23115000,Baghdad,15,Baquba,,0
+BOL,Bolivia,8329000,La Paz,8,Tarija,7.581272750094138,0
+MCO,Monaco,34000,Monaco-Ville,2,Monaco-Ville,,0
+AGO,Angola,12878000,Luanda,5,Namibe,-16.733466933867735,0
+KNA,Saint Kitts and Nevis,38000,Basseterre,1,Basseterre,,1
+DNK,Denmark,5330000,København,5,Frederiksberg,2.8564845448530107,0
+BRA,Brazil,170115000,Brasília,250,Águas Lindas de Goiás,-3.403647271262069,0
+VCT,Saint Vincent and the Grenadines,114000,Kingstown,1,Kingstown,,1
+SOM,Somalia,10097000,Mogadishu,3,Hargeysa,,0
+MRT,Mauritania,2670000,Nouakchott,2,Nouâdhibou,-7.678075855689177,0
+DZA,Algeria,31471000,Alger,18,Ghardaïa,6.4216667376399945,0
+ISR,Israel,6217000,Jerusalem,14,Rehovot,-1.1158789575661665,0
+SWE,Sweden,8861400,Stockholm,15,Gävle,-0.5554165184824177,0
+TKM,Turkmenistan,4459000,Ashgabat,4,Mary,119.85,0
+FJI,Fiji Islands,817000,Suva,1,Suva,-28.5248953001396,0
+IRL,Ireland,3775100,Dublin,2,Cork,3.8136520264726794,1
+LIE,Liechtenstein,32300,Vaduz,2,Vaduz,3.2287822878228782,0
+ZMB,Zambia,9169000,Lusaka,7,Luanshya,-13.895971443141255,0
+ISL,Iceland,279000,Reykjavík,1,Reykjavík,10.449558469360449,0
+TMP,East Timor,885000,Dili,1,Dili,,0
+MDV,Maldives,286000,Male,1,Male,,0
+CHL,Chile,15211000,Santiago de Chile,29,Melipilla,-3.735814198997097,0
+MYS,Malaysia,22244000,Kuala Lumpur,18,Shah Alam,-29.290793183768542,0
+DJI,Djibouti,638000,Djibouti,1,Djibouti,2.4128686327077746,0
+ERI,Eritrea,3850000,Asmara,1,Asmara,-13.907284768211921,0
+ASM,American Samoa,68000,Fagatogo,2,Fagatogo,,1
+CMR,Cameroon,15085000,Yaoundé,7,Nkongsamba,6.724057701256398,0
+MDA,Moldova,4380000,Chisinau,4,Bender (Tîghina),-15.651709401709402,0
+CYM,Cayman Islands,38000,George Town,1,George Town,6.492411467116358,1
+LBR,Liberia,3154000,Monrovia,1,Monrovia,,0
+MEX,Mexico,98881000,Ciudad de México,173,Tierra Blanca,3.36545766587539,0
+URY,Uruguay,3337000,Montevideo,1,Montevideo,4.327139780638053,0
+THA,Thailand,61399000,Bangkok,12,Nakhon Pathom,-24.359515811496554,0
+GAB,Gabon,1226000,Libreville,1,Libreville,4.053798067815874,0
+BFA,Burkina Faso,11937000,Ouagadougou,3,Koudougou,10.177192185370286,0
+AIA,Anguilla,8000,The Valley,2,The Valley,,1
+NZL,New Zealand,3862000,Wellington,9,Lower Hutt,-15.842056650246306,1
+LTU,Lithuania,3698500,Vilnius,5,Panevezys,11.549295774647888,0
+FRA,France,59225700,Paris,40,Montreuil,2.286404950130992,0
+SWZ,Swaziland,1008000,Mbabane,1,Mbabane,-8.079268292682928,0
+SUR,Suriname,417000,Paramaribo,1,Paramaribo,23.229461756373937,0
+MAR,Morocco,28351000,Rabat,22,El Araich,7.787790177239363,0
+LBY,Libyan Arab Jamahiriya,5605000,Tripoli,4,al-Zawiya,10.462994921354962,0
+PSE,Palestine,3101000,Gaza,6,Rafah,,0
+TUN,Tunisia,9586000,Tunis,8,Gabès,5.968885596359403,0
+NOR,Norway,4478500,Oslo,5,Bærum,-4.873834517832692,0
+VUT,Vanuatu,190000,Port-Vila,1,Port-Vila,6.097560975609756,1
+MLI,Mali,11234000,Bamako,1,Bamako,7.70485120260905,0
+GBR,United Kingdom,59623400,London,81,Douglas,6.284555415898769,1
+MNG,Mongolia,2662000,Ulan Bator,1,Ulan Bator,11.789924973204716,0
+KIR,Kiribati,83000,Bairiki,2,Bairiki,,0
+SHN,Saint Helena,6000,Jamestown,1,Jamestown,,1
+LCA,Saint Lucia,154000,Castries,1,Castries,,1
+LAO,Laos,5433000,Vientiane,2,Savannakhet,-26.00229095074456,0
+PRY,Paraguay,5496000,Asunción,5,Fernando de la Mora,-11.627420198848771,0
+VAT,Holy See (Vatican City State),1000,Città del Vaticano,1,Città del Vaticano,,0
+BHS,Bahamas,307000,Nassau,1,Nassau,5.37795040334628,0
+RUS,Russian Federation,146934000,Moscow,189,Novyi Urengoi,-37.558720419694396,0
+GNB,Guinea-Bissau,1213000,Bissau,1,Bissau,7.720588235294118,0
+NAM,Namibia,1726000,Windhoek,1,Windhoek,-8.3628841607565,0
+OMN,Oman,2542000,Masqat,5,Masqat,4.649291153346128,0
+VIR,"Virgin Islands, U.S.",93000,Charlotte Amalie,1,Charlotte Amalie,,1
+NER,Niger,10730000,Niamey,3,Maradi,7.974683544303797,0
+CYP,Cyprus,754700,Nicosia,2,Limassol,13.18214892068882,0
+KEN,Kenya,30080000,Nairobi,8,Nyeri,-9.99902353285812,0
+MMR,Myanmar,45611000,Rangoon (Yangon),16,Pagakku (Pakokku),5.465186986926117,0
+ITA,Italy,57680000,Roma,58,Pesaro,1.4303649818574227,0
+ARM,Armenia,3520000,Yerevan,3,Vanadzor,11.432083589428396,0
+EGY,Egypt,68470000,Cairo,37,Disuq,9.380165835724771,0
+COK,Cook Islands,20000,Avarua,1,Avarua,,0
+GHA,Ghana,20212000,Accra,5,Sekondi-Takoradi,3.675188843695526,0
+ZWE,Zimbabwe,11669000,Harare,6,Gweru,-31.36101499423299,1
+CAN,Canada,31147000,Ottawa,49,Barrie,-4.277955200071609,1
+KOR,South Korea,46844000,Seoul,70,Mun-gyong,-27.521557178495247,0
+PCN,Pitcairn,50,Adamstown,1,Adamstown,,0
+MHL,Marshall Islands,64000,Dalap-Uliga-Darrit,1,Dalap-Uliga-Darrit,,1
+IND,India,1013662000,New Delhi,341,Vejalpur,3.8418661687243945,0
+NGA,Nigeria,111506000,Abuja,64,Epe,12.08399433669379,0
+MSR,Montserrat,11000,Plymouth,1,Plymouth,,1
+BRN,Brunei,328000,Bandar Seri Begawan,1,Bandar Seri Begawan,-6.059390048154093,0
+POL,Poland,38653600,Warszawa,44,Jelenia Góra,11.841251585124892,0
+BIH,Bosnia and Herzegovina,3972000,Sarajevo,3,Zenica,,0
+GNQ,Equatorial Guinea,453000,Malabo,1,Malabo,-47.7859778597786,0
+FRO,Faroe Islands,43000,Tórshavn,1,Tórshavn,,0
+UZB,Uzbekistan,24318000,Toskent,17,Termiz,-33.36150234741784,0
+COD,"Congo, The Democratic Republic of the",51654000,Kinshasa,18,Kalemie,181.4874696847211,0
+MWI,Malawi,10925000,Lilongwe,2,Lilongwe,-33.2409972299169,0
+NIU,Niue,2000,Alofi,1,Alofi,,1
+SPM,Saint Pierre and Miquelon,7000,Saint-Pierre,1,Saint-Pierre,,0
+DEU,Germany,82164700,Berlin,93,Esslingen am Neckar,1.452378846371502,0
+TUR,Turkey,66591000,Ankara,62,Bandirma,11.420670255179196,0
+ATG,Antigua and Barbuda,68000,Saint John´s,1,Saint John´s,4.794520547945205,1
+MTQ,Martinique,395000,Fort-de-France,1,Fort-de-France,6.721375537319266,0
+VNM,Vietnam,79832000,Hanoi,22,Buon Ma Thuot,-3.9633879302794077,0
+ARG,Argentina,37032000,Buenos Aires,57,Tandil,5.235841761776623,0
+EST,Estonia,1439200,Tallinn,2,Tartu,58.05398991397212,0
+TKL,Tokelau,2000,Fakaofo,1,Fakaofo,,1
+NCL,New Caledonia,214000,Nouméa,1,Nouméa,,0
+UGA,Uganda,21778000,Kampala,1,Kampala,-8.334543342529404,0
+SMR,San Marino,27000,San Marino,2,San Marino,,0
+BMU,Bermuda,65000,Hamilton,2,Hamilton,6.301369863013699,1
+LBN,Lebanon,3282000,Beirut,2,Tripoli,13.166765813999604,0
+HKG,Hong Kong,6782000,Victoria,2,Victoria,-4.125338402165774,1
+BHR,Bahrain,617000,al-Manama,1,al-Manama,4.412005904543218,0
+SDN,Sudan,29490000,Khartum,12,Juba,,0
+GLP,Guadeloupe,456000,Basse-Terre,2,Basse-Terre,,0
+MDG,Madagascar,15942000,Antananarivo,5,Fianarantsoa,5.782792665726375,0
+AZE,Azerbaijan,7734000,Baku,4,Mingäçevir,0.6585365853658537,0
+YEM,Yemen,18112000,Sanaa,6,Ibb,5.445976610228661,0
+ESP,Spain,39441700,Madrid,59,Torrejón de Ardoz,3.985106131033718,0
+SYR,Syria,16125000,Damascus,11,Idlib,1.629547484828882,0
+ANT,Netherlands Antilles,217000,Willemstad,1,Willemstad,,0
+FSM,"Micronesia, Federated States of",119000,Palikir,2,Palikir,,0
+FIN,Finland,5171300,Helsinki [Helsingfors],7,Lahti,1.7365834119149148,0
+MLT,Malta,380200,Valletta,2,Valletta,5.2127022168963455,1
+GEO,Georgia,4968000,Tbilisi,5,Sohumi,2.363268062120189,0
+NLD,Netherlands,15864000,Amsterdam,28,Alkmaar,3.019324341568695,0
+ETH,Ethiopia,62565000,Addis Abeba,7,Bahir Dar,2.7993527508090614,0
+LVA,Latvia,2424200,Riga,3,Liepaja,13.459833303777266,0
+GRD,Grenada,94000,Saint George´s,1,Saint George´s,,0
+KAZ,Kazakstan,16223000,Astana,21,Zhezqazghan,4.242398323568405,0
+WLF,Wallis and Futuna,15000,Mata-Utu,1,Mata-Utu,,0
+HUN,Hungary,10043200,Budapest,9,Székesfehérvár,5.124798536394128,0
+ALB,Albania,3401200,Tirana,1,Tirana,28.2,0
+BGD,Bangladesh,129155000,Dhaka,24,Gazipur,2.771694925858725,0
+CAF,Central African Republic,3615000,Bangui,1,Bangui,6.143001007049345,0
+BWA,Botswana,1622000,Gaborone,2,Francistown,-2.0466058763931105,0
+GUM,Guam,168000,Agaña,2,Agaña,5.369718309859155,1
+BGR,Bulgaria,8190900,Sofija,10,Šumen,19.756121545874716,0
+NIC,Nicaragua,5074000,Managua,4,Masaya,-1.7301038062283738,0
+CIV,Côte d’Ivoire,14786000,Yamoussoukro,5,Korhogo,10.306271268838113,0
+USA,United States,278357000,Washington,274,Charleston,4.92916938934027,1
+AUT,Austria,8091800,Wien,6,Klagenfurt,2.8321805606115764,0
+NPL,Nepal,23930000,Kathmandu,5,Birgunj,-1.4265040314244366,0
+COL,Colombia,42321000,Santafé de Bogotá,38,Giron,-2.1119525096084324,0
+DOM,Dominican Republic,8495000,Santo Domingo de Guzmán,6,San Felipe de Puerto Plata,5.107455558503582,0
+JAM,Jamaica,2583000,Kingston,3,Portmore,2.216602201725677,0
+PRI,Puerto Rico,3869000,San Juan,9,Toa Baja,6.230529595015576,0
+GRC,Greece,10545700,Athenai,8,Larisa,0.6486252146799393,0
+LKA,Sri Lanka,18827000,Colombo,7,Negombo,4.07527665495991,0
+CHN,China,1277558000,Peking,363,Huangyan,7.033634478527741,0
+ROM,Romania,22455500,Bucuresti,29,Resita,9.514106133226186,0
+GTM,Guatemala,11385000,Ciudad de Guatemala,4,Quetzaltenango,6.804517615328426,0
+KWT,Kuwait,1972000,Kuwait,3,Kuwait,-10.983439238797617,0
+AFG,Afghanistan,22720000,Kabul,4,Mazar-e-Sharif,,0
+IDN,Indonesia,212107000,Jakarta,85,Banyuwangi,-60.47385605715296,0
+GUY,Guyana,861000,Georgetown,1,Georgetown,-2.826379542395693,0
+HND,Honduras,6485000,Tegucigalpa,3,La Ceiba,13.540557802852884,0
+TGO,Togo,4629000,Lomé,1,Lomé,3.5,0
+GIB,Gibraltar,25000,Gibraltar,1,Gibraltar,,1
+TWN,Taiwan,22256000,Taipei,42,Miaoli,-2.731817301889156,0
+SJM,Svalbard and Jan Mayen,3200,Longyearbyen,1,Longyearbyen,,0
+ECU,Ecuador,12646000,Quito,15,Esmeraldas,0.005058424806515251,0
+SVN,Slovenia,1987800,Ljubljana,2,Maribor,8.537523349082518,0
+SLB,Solomon Islands,444000,Honiara,1,Honiara,-17.272727272727273,0
+VGB,"Virgin Islands, British",21000,Road Town,1,Road Town,6.806282722513089,1
+PRK,North Korea,24039000,Pyongyang,13,Kaesong,,0
+SYC,Seychelles,77000,Victoria,1,Victoria,-0.5565862708719852,1
+DMA,Dominica,71000,Roseau,1,Roseau,5.349794238683128,0
+PYF,French Polynesia,235000,Papeete,2,Papeete,4.7375160051216385,0
+LUX,Luxembourg,435700,Luxembourg [Luxemburg/Lëtzebuerg],1,Luxembourg [Luxemburg/Lëtzebuerg],5.167858753785682,0
+ARE,United Arab Emirates,2441000,Abu Dhabi,5,Ajman,3.0396786625413883,0
+QAT,Qatar,599000,Doha,1,Doha,6.188340807174888,0
+JOR,Jordan,5083000,Amman,5,Wadi al-Sir,6.736633101687704,0
+GIN,Guinea,7430000,Conakry,1,Conakry,-1.3008812421317666,0
+WSM,Samoa,180000,Apia,1,Apia,-10.19108280254777,1
+JPN,Japan,126714000,Tokyo,248,Tsuyama,-9.674004767404197,0
+IOT,British Indian Ocean Territory,0,,0,,,0
+SGS,South Georgia and the South Sandwich Islands,0,,0,,,0
+ATA,Antarctica,0,,0,,,0
+BVT,Bouvet Island,0,,0,,,0
+ATF,French Southern territories,0,,0,,,0
+HMD,Heard Island and McDonald Islands,0,,0,,,0
+UMI,United States Minor Outlying Islands,0,,0,,,1

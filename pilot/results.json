@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "kind": "scripted SQL replay",
+  "probe_sha256": "86d5bd1cebe175ef3b371be1a06c0f00a800ae92c453abf4fdd1322aa6f9ee32",
+  "per_engine": {
+    "a2": {
+      "engine": "sqlite",
+      "interactive_sql_only": {
+        "pairs": 30,
+        "four_loads_p50_ms": 1.372,
+        "two_loads_p50_ms": 1.019,
+        "four_loads_p95_ms": 1.514,
+        "two_loads_p95_ms": 1.164,
+        "p50_reduction_pct": 25.7
+      }
+    },
+    "b3": {
+      "engine": "duckdb",
+      "interactive_sql_only": {
+        "pairs": 30,
+        "four_loads_p50_ms": 1383.664,
+        "two_loads_p50_ms": 706.245,
+        "four_loads_p95_ms": 2259.617,
+        "two_loads_p95_ms": 1140.685,
+        "p50_reduction_pct": 49.0
+      }
+    }
+  },
+  "identical_for_both_engines": {
+    "changed_ids": [
+      11,
+      12,
+      13,
+      15,
+      16,
+      18,
+      20
+    ],
+    "candidates": {
+      "spec": {
+        "original_exact": false,
+        "audited_exact": true,
+        "reward": 1.0
+      },
+      "ignore_direction": {
+        "original_exact": true,
+        "audited_exact": false,
+        "reward": 0.59
+      },
+      "wrong_long_threshold": {
+        "original_exact": false,
+        "audited_exact": false,
+        "reward": 0.59
+      },
+      "both_errors": {
+        "original_exact": false,
+        "audited_exact": false,
+        "reward": 0.48
+      }
+    },
+    "controls": {
+      "same_count_wrong_source": 0.075,
+      "duplicate_output": 0.15,
+      "frozen_output_on_changed_inputs": 0.15
+    }
+  }
+}

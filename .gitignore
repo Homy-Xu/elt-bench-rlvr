@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env*
+*.pem
+*.p8
+*.key
+runs/
+*.duckdb*
+.DS_Store
+*.tfstate*
+.terraform/
+profiles.yml

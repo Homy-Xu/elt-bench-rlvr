@@ -1,0 +1,10 @@
+{
+  "streams": {
+    "train": "csv",
+    "cars": "api"
+  },
+  "sql": "WITH car_counts AS (\n    SELECT\n        train_id,\n        COUNT(*) AS total_cars,\n        SUM(CASE WHEN len = 'long' THEN 1 ELSE 0 END) AS long_cars_count,\n        SUM(CASE WHEN roof = 'none' THEN 1 ELSE 0 END) AS open_roof_count\n    FROM cars\n    GROUP BY train_id\n),\ncar_positions AS (\n    SELECT\n        train_id,\n        MAX(CASE WHEN position = 3 AND sides = 'double' THEN 1 ELSE 0 END) AS has_double_sided_third_pos,\n        MAX(CASE WHEN position = 1 AND shape = 'rectangle' THEN 1 ELSE 0 END) AS has_rectangular_head_car\n    FROM cars\n    GROUP BY train_id\n)\nSELECT\n    t.id AS train_id,\n    t.direction,\n    CASE WHEN t.direction = 'east' AND cc.total_cars < 4 THEN 1 ELSE 0 END AS run_east_and_has_less_than_4_cars,\n    CASE WHEN cc.long_cars_count > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n    car_positions.has_double_sided_third_pos AS has_double_sided_cars_in_3rd_position,\n    car_positions.has_rectangular_head_car AS has_rectangular_shaped_head_cars,\n    COALESCE(cc.open_roof_count, 0) AS number_of_open_roof_car\nFROM train t\nLEFT JOIN car_counts cc ON t.id = cc.train_id\nLEFT JOIN car_positions ON t.id = car_positions.train_id;",
+  "mode": "replace",
+  "task_id": "trains",
+  "version": 1
+}
